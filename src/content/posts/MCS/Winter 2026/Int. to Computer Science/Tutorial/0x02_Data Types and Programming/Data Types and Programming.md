@@ -1,5 +1,6 @@
 ---
 title: "Data Types and Programming"
+slug: "mcs/winter-2026/int-to-computer-science/tutorial/0x02_data-types-and-programming/date-types-and-programming"
 published: 2026-10-20
 description: "C types, conversions, overflow, Boolean expressions, characters, floating-point arithmetic, and integer division."
 tags: [MCS]
@@ -321,3 +322,76 @@ Useful review questions follow.
 ## Source attribution
 
 The functions, dispatcher, and README material summarized here come from the supplied `C_Types_Demo` folder. That folder contains no explicit license notice. Explanations, tables, and experiment organization were added for these notes.
+
+---
+
+## Tutorial 02 — Numbers, Characters, and Booleans in C
+
+### Abstract types and their C representations
+
+The lecture uses mathematical natural numbers, integers, rationals, characters, and truth values. On the course's Unix platform, the matching C types are respectively *unsigned int*, *int*, *float* or *double* for approximations, *char*, and *bool* from *stdbool.h* (C99–C17). C integer types have finite ranges. Comparisons and logical operators yield an *int* equal to zero or one.
+
+| Typical type on the course platform | Bytes | Signed range | Unsigned range |
+| --- | ---: | --- | --- |
+| char | 1 | −128 to 127 | 0 to 255 |
+| short | 2 | −32,768 to 32,767 | 0 to 65,535 |
+| int | 4 | −2,147,483,648 to 2,147,483,647 | 0 to 4,294,967,295 |
+| long | 8 | $-2^{63}$ through $2^{63}-1$ | $0$ through $2^{64}-1$ |
+
+An eight-bit byte has 256 patterns. For two, four, and eight such bytes the counts are $2^{16}$, $2^{32}$, and $2^{64}$. C guarantees that *sizeof(char)* is one. Other sizes and the signedness of plain *char* depend on the implementation.
+
+In eight-bit two's complement, 00000001 and 01111111 represent 1 and 127 in either interpretation. The patterns 10000000 and 11111111 represent −128 and −1 when signed, or 128 and 255 when unsigned. To encode −1, invert the bits of 00000001 and add one. Signed integer overflow has undefined behavior. Choose *int* by default for ordinary integer computations.
+
+### Evaluate the expressions
+
+The examples assume ASCII and C17. Integers truncate toward zero on division. The remainder operator is written *%*. Character literals such as 'a' have type *int* in C.
+
+| C expression | Value | Result type |
+| --- | --- | --- |
+| `3 + 2`, `3 - 5` | 5, −2 | int |
+| `7 / 2`, `-7 / 2`, `7 % 2` | 3, −3, 1 | int |
+| `4 % 2 == 0`, `3 - 5 == -2` | 1, 1 | int |
+| `'a'`, `'a' == 'a'`, `'a' < 'b'` | 97, 1, 1 | int |
+| `'Z' < 'a'`, `'3' != 3` | 1, 1 | int |
+| `true`, `!true`, `true && false` | 1, 0, 0 | int |
+| `false \|\| true`, `!(true && false)` | 1, 1 | int |
+| `7.0 / 2`, `7 / 2.0`, `(double)7 / 2`, `3 + 0.5` | 3.5 in each case | double |
+
+ASCII digits run from 48 to 57, uppercase letters from 65 to 90, and lowercase letters from 97 to 122. The null character has code zero. Thus *Zebra* precedes *ant* in bytewise lexicographic ordering, and the digit '3' (51) differs from the integer 3. The lecture's abstract type system rejects that last comparison.
+
+~~~c
+#include <stdbool.h>
+
+char e = 'A';
+char f = e + 1;                    /* 'B' */
+int code = e;                      /* 65 */
+int g = 'Z' - 'A';                 /* 25 */
+int h = '5' - '0';                 /* 5 */
+bool upper = e >= 'A' && e <= 'Z'; /* true */
+char lower_letter = 'a';
+char up = lower_letter - 'a' + 'A'; /* 'A' */
+
+bool p = true, q = false;
+bool r = (5 > 3);                  /* true */
+bool s = (5 > 3) && !p;            /* false */
+bool t = p || false;               /* true */
+~~~
+
+Zero is false in a condition and any nonzero value is true. With *x* initially 5, *x* is true, *x - 5* is false, and *x > 3* evaluates to 1. The expression *x = 0* assigns zero, whereas *x == 0* tests equality. Compiler warnings can catch accidental assignments. Logical AND skips the right operand when the left is false, and logical OR skips it when the left is true. This matters if the second expression has side effects, divides by a value, or dereferences a pointer.
+
+### Floating-point division, promotion, and explicit casts
+
+On the course platform, IEEE binary32 *float* occupies four bytes, with about seven significant digits and a largest magnitude near $3.4\times10^{38}$. Binary64 *double* occupies eight bytes, with about 15–16 significant digits and a largest magnitude near $1.8\times10^{308}$. The literal *3.14f* has type *float*. Unsuffixed *3.141592653589793* and *0.1* have type *double*. Binary floating point approximates decimal 0.1. The course uses *double* by default and *float* when storage matters.
+
+~~~c
+int a = 7 / 2;                  /* 3 */
+int b = 7 % 2;                  /* 1 */
+double c = 7.0 / 2;             /* 3.5 */
+double d = (double)a / 2;       /* 1.5 */
+int i = 3;
+double mixed = i + 0.5;         /* 3.5 */
+float as_float = (float)i;      /* 3.0f */
+int truncated = (int)3.9;       /* 3 */
+~~~
+
+For integer *sum* and nonzero integer *count*, `double avg = sum / count;` performs integer division before assignment. Use `(double)sum / count` to preserve the fractional part. The usual arithmetic conversions depend on operand types. Converting an integer to a floating-point type can round it when the destination lacks enough precision. Conversion of an in-range finite floating-point value to an integer discards the fractional part.

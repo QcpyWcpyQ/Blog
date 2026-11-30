@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="199" viewBox="0 0 470 199" role="img" aria-labelledby="title"><title id="title">An injection and a surjection in the opposite direction</title><rect width="470" height="199" fill="white"/><defs><marker id="red" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#a44036"/></marker><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#21618a"/></marker></defs>
+<text x="48" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="italic">A</text>
+<ellipse cx="48" cy="96" rx="24" ry="52" stroke="#25394b" stroke-width="1.6" fill="none"/>
+<text x="183" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="italic">B</text>
+<ellipse cx="183" cy="96" rx="24" ry="67" stroke="#25394b" stroke-width="1.6" fill="none"/>
+<path d="M54.0,59.3 L176.0,44.8" stroke="#21618a" stroke-width="1.8" fill="none" marker-end="url(#blue)"/>
+<path d="M54.0,84.1 L176.0,85.9" stroke="#21618a" stroke-width="1.8" fill="none" marker-end="url(#blue)"/>
+<path d="M54.0,108.0 L176.0,107.1" stroke="#21618a" stroke-width="1.8" fill="none" marker-end="url(#blue)"/>
+<path d="M53.4,129.3 L176.7,68.1" stroke="#21618a" stroke-width="1.8" fill="none" marker-end="url(#blue)"/>
+<circle cx="48" cy="60" r="4" fill="#25394b"/>
+<circle cx="48" cy="84" r="4" fill="#25394b"/>
+<circle cx="48" cy="108" r="4" fill="#25394b"/>
+<circle cx="48" cy="132" r="4" fill="#25394b"/>
+<circle cx="183" cy="44" r="4" fill="#25394b"/>
+<circle cx="183" cy="65" r="4" fill="#25394b"/>
+<circle cx="183" cy="86" r="4" fill="#25394b"/>
+<circle cx="183" cy="107" r="4" fill="#25394b"/>
+<circle cx="183" cy="128" r="4" fill="#25394b"/>
+<circle cx="183" cy="149" r="4" fill="#25394b"/>
+<text x="115" y="187" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#25394b" font-style="normal">Injection</text>
+<text x="286" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="italic">A</text>
+<ellipse cx="286" cy="96" rx="24" ry="52" stroke="#25394b" stroke-width="1.6" fill="none"/>
+<text x="421" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="italic">B</text>
+<ellipse cx="421" cy="96" rx="24" ry="67" stroke="#25394b" stroke-width="1.6" fill="none"/>
+<path d="M415.0,44.7 L293.0,59.2" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M415.0,85.9 L293.0,84.1" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M415.0,107.0 L293.0,107.9" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M415.6,67.7 L292.3,128.9" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M415.0,128.2 L293.0,131.8" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M415.0,148.3 L292.9,132.9" stroke="#a44036" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<circle cx="286" cy="60" r="4" fill="#25394b"/>
+<circle cx="286" cy="84" r="4" fill="#25394b"/>
+<circle cx="286" cy="108" r="4" fill="#25394b"/>
+<circle cx="286" cy="132" r="4" fill="#25394b"/>
+<circle cx="421" cy="44" r="4" fill="#25394b"/>
+<circle cx="421" cy="65" r="4" fill="#25394b"/>
+<circle cx="421" cy="86" r="4" fill="#25394b"/>
+<circle cx="421" cy="107" r="4" fill="#25394b"/>
+<circle cx="421" cy="128" r="4" fill="#25394b"/>
+<circle cx="421" cy="149" r="4" fill="#25394b"/>
+<text x="353" y="187" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#25394b" font-style="normal">Surjection</text>
+</svg>

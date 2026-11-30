@@ -10,6 +10,12 @@ image: ""
 
 Source: the supplied Week 1 homework screenshot, containing Problems 1–4. The statements below normalize the wording and mathematical notation. All solutions include the supporting arguments.
 
+## Read
+
+Paul Zeitz, *The Art and Craft of Problem Solving*, pp. 13–15.
+
+## Write
+
 ## Problem 1: a mutilated $4\times4$ board, without coloring
 
 **Problem.** Prove, with all details, that a $4\times4$ square board with two opposite corner unit squares removed cannot be tiled by dominoes. Use a **case-by-case strategy without coloring**.

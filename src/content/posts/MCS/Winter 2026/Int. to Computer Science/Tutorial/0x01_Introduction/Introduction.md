@@ -310,3 +310,68 @@ A completed tutorial solution should satisfy all of the following:
 - The C program implements that algorithm and compiles without errors or warnings.
 - Tests include typical, boundary, and minimal or zero-input cases, and all expected results are checked.
 - The reasoning connecting the output to the specification can be explained.
+
+---
+
+## Tutorial 01 — Martha Kafri
+
+Martha Kafri teaches tutorials and labs. Her office is L221 and office hours are available by request. When writing to martha.kafri@gtiit.edu.cn, include the course and reason in the subject, your full name and student ID, your group, and a clear question.
+
+### From the problem to a tested program
+
+Read the problem description and requirements in English, write the specification, design the algorithm in pseudocode, implement it in C, and test it against the specification. Some exercises guide each step, while others ask you to design the approach. Practice regularly, experiment, and be prepared to explain every part of your solution. If you are stuck, reread the task, start with a part you understand, identify the exact difficulty, and bring your attempt to a tutorial, lab, office hour, or email exchange.
+
+The tutorial permits AI for explanations, concepts, examples, and interpreting errors. Submitted solutions must be your own work. Be ready to explain your approach and code.
+
+### The Ubuntu terminal and Visual Studio Code
+
+A graphical interface uses windows, icons, and menus. The command line uses repeatable text commands to navigate, manage files, compile, and run programs. VS Code and its integrated terminal use the same filesystem. Type commands with the correct case, separate arguments with spaces, and press Enter. In *ls -l notes*, the command is *ls*, the option is *-l*, and the argument is the directory *notes*.
+
+| Predict the output | Answer |
+| --- | --- |
+| date | The current date and time |
+| uptime | How long the system has been running, with session and load information on Ubuntu |
+| uname | The operating-system kernel name |
+| hostname | The name of the computer |
+| pwd | The absolute path of the working directory |
+| ls | The visible entries in the working directory |
+
+### Build and explore the directory tree
+
+Starting in the home directory, create the filesystem shown in the slides.
+
+~~~sh
+mkdir intro_to_cs
+cd intro_to_cs
+mkdir notes data exercises
+touch notes/algorithms.txt
+touch notes/linux.txt
+touch data/numbers.txt
+pwd
+ls
+ls -l
+ls -R
+~~~
+
+The working directory in the example is */home/student/intro_to_cs*. The absolute path */home/student/intro_to_cs/notes/algorithms.txt* and the relative path *notes/algorithms.txt* refer to the same file from there. Use *cd notes* to enter a directory, *cd ..* for its parent, and *cd* to return home.
+
+**Predict the location.** Starting in */home/student/intro_to_cs/data*, run *cd ../notes* and then *pwd*. The first part climbs to *intro_to_cs* and the second enters its sibling directory *notes*. The output is */home/student/intro_to_cs/notes*.
+
+### Read, copy, move, and remove files
+
+~~~sh
+echo "Hello, world!"
+echo "Algorithms are instructions." > notes/algorithms.txt
+cat notes/algorithms.txt
+cp notes/linux.txt data/
+mv data/numbers.txt notes/
+ls -R
+rm notes/linux.txt
+rm -r exercises
+~~~
+
+Run this sequence from *intro_to_cs*. The redirection writes the line to the file and *cat* displays it. The slide's *cat notes/hello.txt* likewise displays that file if it exists. After the copy and move, *linux.txt* is present in both directories and *numbers.txt* is in *notes*. The first removal leaves *data/linux.txt* in place. Recursive removal deletes a directory and its contents. The terminal ordinarily has no recycle bin for these commands. The option *-r* also makes *cp* copy whole directories. Tab completes an unambiguous name (for example, *cd int* followed by Tab); the up arrow recalls a previous command.
+
+### From source file to running program
+
+Edit and save the source file, compile it to an executable, load it, and execute it. The Euclidean division program above follows this workflow. In Lab 1, use the technical guide for the Ubuntu/WSL and VS Code setup and screenshots, then follow the lab sheet to work on the same files from the editor and terminal.

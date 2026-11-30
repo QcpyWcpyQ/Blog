@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 226" role="img" aria-label="Venn diagram solutions for the two symmetric difference identities"><rect width="550" height="226" fill="white"/><defs>
+<clipPath id="c0"><circle cx="84" cy="82" r="54"/></clipPath>
+<clipPath id="c1"><circle cx="153" cy="82" r="54"/></clipPath>
+<clipPath id="c2"><circle cx="118" cy="137" r="54"/></clipPath>
+</defs>
+<g transform="translate(12 0)">
+<circle cx="84" cy="82" r="54" fill="#87b9d4"/>
+<circle cx="153" cy="82" r="54" fill="#87b9d4"/>
+<g clip-path="url(#c0)"><circle cx="153" cy="82" r="54" fill="white"/></g>
+<circle cx="118" cy="137" r="54" fill="white"/>
+<circle cx="84" cy="82" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="153" cy="82" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="118" cy="137" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<text x="42" y="49" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">A</text>
+<text x="194" y="49" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">B</text>
+<text x="119" y="181" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">C</text>
+<text x="118" y="213" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">(a)</text>
+</g>
+<g transform="translate(282 0)">
+<circle cx="84" cy="82" r="54" fill="#87b9d4"/>
+<circle cx="153" cy="82" r="54" fill="white"/>
+<circle cx="118" cy="137" r="54" fill="white"/>
+<g clip-path="url(#c0)"><g clip-path="url(#c1)"><circle cx="118" cy="137" r="54" fill="#87b9d4"/></g></g>
+<circle cx="84" cy="82" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="153" cy="82" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="118" cy="137" r="54" fill="none" stroke="#25394b" stroke-width="1.8"/>
+<text x="42" y="49" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">A</text>
+<text x="194" y="49" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">B</text>
+<text x="119" y="181" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">C</text>
+<text x="118" y="213" text-anchor="middle" fill="#152c40" font-family="sans-serif" font-size="17">(b)</text>
+</g>
+</svg>

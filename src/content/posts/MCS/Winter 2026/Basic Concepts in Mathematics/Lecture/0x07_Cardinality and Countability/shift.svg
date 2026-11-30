@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="104" viewBox="0 0 340 104" role="img" aria-labelledby="title"><title id="title">The shift sends 1 to 5, 2 to 6, and 3 to 7</title><rect width="340" height="104" fill="white"/><defs><marker id="red" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#a44036"/></marker><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#21618a"/></marker></defs>
+<path d="M30,71 C54,8 165,8 190,70" fill="none" stroke="#21618a" stroke-width="1.5" marker-end="url(#blue)"/>
+<path d="M70,71 C94,5 205,5 230,70" fill="none" stroke="#21618a" stroke-width="1.5" marker-end="url(#blue)"/>
+<path d="M110,71 C134,2 245,2 270,70" fill="none" stroke="#21618a" stroke-width="1.5" marker-end="url(#blue)"/>
+<text x="30" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">1</text>
+<text x="70" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">2</text>
+<text x="110" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">3</text>
+<text x="150" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">4</text>
+<text x="190" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">5</text>
+<text x="230" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">6</text>
+<text x="270" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#25394b" font-style="normal">7</text>
+<text x="315" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#25394b" font-style="normal">…</text>
+<text x="145" y="15" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#25394b" font-style="normal">+4</text>
+</svg>

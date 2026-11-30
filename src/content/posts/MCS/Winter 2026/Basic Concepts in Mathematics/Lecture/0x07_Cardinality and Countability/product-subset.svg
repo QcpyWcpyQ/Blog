@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="334" height="253" viewBox="0 0 334 253" role="img" aria-labelledby="title"><title id="title">Rows of a subset of A × B</title><rect width="334" height="253" fill="white"/><defs><marker id="red" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#a44036"/></marker><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3.5 L0,7 Z" fill="#21618a"/></marker></defs>
+<path d="M159 29 Q186 19 199 45 Q198 79 216 96 Q233 114 270 123 Q300 131 295 154 Q291 171 256 172 Q226 172 209 196 Q196 217 177 212 Q156 207 142 187 Q122 169 91 167 Q61 164 60 142 L60 101 Q59 72 91 71 Q125 71 140 45 Q150 30 159 29Z" fill="#e2eff5" stroke="#21618a" stroke-width="2"/>
+<text x="37" y="197" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">b₁</text>
+<circle cx="91" cy="192" r="3.5" fill="#25394b"/>
+<circle cx="180" cy="192" r="5.3" fill="#21618a"/>
+<circle cx="269" cy="192" r="3.5" fill="#25394b"/>
+<text x="37" y="149" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">b₂</text>
+<circle cx="91" cy="144" r="5.3" fill="#21618a"/>
+<circle cx="180" cy="144" r="5.3" fill="#21618a"/>
+<circle cx="269" cy="144" r="5.3" fill="#21618a"/>
+<text x="37" y="101" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">b₃</text>
+<circle cx="91" cy="96" r="5.3" fill="#21618a"/>
+<circle cx="180" cy="96" r="5.3" fill="#21618a"/>
+<circle cx="269" cy="96" r="3.5" fill="#25394b"/>
+<text x="37" y="53" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">b₄</text>
+<circle cx="91" cy="48" r="3.5" fill="#25394b"/>
+<circle cx="180" cy="48" r="5.3" fill="#21618a"/>
+<circle cx="269" cy="48" r="3.5" fill="#25394b"/>
+<text x="91" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">a₁</text>
+<text x="180" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">a₂</text>
+<text x="269" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#25394b" font-style="italic">a₃</text>
+<text x="242" y="147" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#21618a" font-style="italic">S</text>
+</svg>

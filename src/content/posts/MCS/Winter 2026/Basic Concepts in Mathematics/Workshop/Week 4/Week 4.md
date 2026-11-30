@@ -159,3 +159,59 @@ image: ""
     Thus the diagram shades all of $A$ outside $C$, together with $A\cap B\cap C$. The set $D$ does not change the shaded region.
 
     ![Euler–Venn diagram for Exercise 4](./exercise-4-venn.svg)
+
+---
+
+## Suggested in-class assignments
+
+Let $U=\{1,2\}$ and $F=\{\varnothing,\{1\},\{2\},U\}$. For each predicate $P(A,B)$ below, determine whether (a) $\forall A\in F\;\exists B\in F\;P(A,B)$ and (b) $\exists B\in F\;\forall A\in F\;P(A,B)$ are true. Justify both answers.
+
+- **Exercise 1**
+  $A\cup B=U$.
+
+  - **Solution 1.1**
+    Both statements are true. The choice $B=U$ works for every $A$.
+
+---
+
+- **Exercise 2**
+  $A\cap B=\varnothing$.
+
+  - **Solution 2.1**
+    Both statements are true. Choose $B=\varnothing$ for every $A$.
+
+---
+
+- **Exercise 3**
+  $A\setminus B=\varnothing$.
+
+  - **Solution 3.1**
+    Both statements are true. Every $A\in F$ is contained in $U$, so $B=U$ works for every $A$.
+
+---
+
+- **Exercise 4**
+  $A\mathbin{\Delta}B=U$.
+
+  - **Solution 4.1**
+    (a) True. For a given $A$, take $B=U\setminus A$. Each element then belongs to exactly one of $A,B$.
+
+    (b) False. For any proposed $B$, choose $A=B$. Then $A\mathbin{\Delta}B=\varnothing$.
+
+---
+
+- **Exercise 5**
+  $A\cup B=A\cap B$.
+
+  - **Solution 5.1**
+    (a) True. Choose $B=A$.
+
+    (b) False. Equality forces $A=B$. One fixed $B$ cannot equal both $\varnothing$ and $U$.
+
+---
+
+- **Exercise 6**
+  $A\cap B=\{1\}$.
+
+  - **Solution 6.1**
+    Both statements are false. When $A=\varnothing$, its intersection with every $B$ is empty.

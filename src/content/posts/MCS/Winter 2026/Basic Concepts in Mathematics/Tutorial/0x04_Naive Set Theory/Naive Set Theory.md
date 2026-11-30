@@ -201,3 +201,14 @@ image: ""
     A\setminus(B\mathbin{\Delta}C)
     =[A\setminus(B\cup C)]\cup(A\cap B\cap C).
     $$
+
+---
+
+- **Exercise 6**
+  Express intersection and set difference using only union and symmetric difference.
+
+  - **Solution 6.1**
+    Write $I=(A\cup B)\mathbin{\Delta}(A\mathbin{\Delta}B)$. Removing the points belonging to exactly one set from the union leaves exactly the points common to both. Thus $I=A\cap B$. Since $I\subseteq A$, we also have
+    $$
+    A\setminus B=A\mathbin{\Delta}\big((A\cup B)\mathbin{\Delta}(A\mathbin{\Delta}B)\big).
+    $$

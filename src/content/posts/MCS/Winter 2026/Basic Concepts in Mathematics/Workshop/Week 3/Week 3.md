@@ -98,3 +98,9 @@ image: ""
     Q=P=R,
     $$
     contradicting the requirement that $P$ lie strictly between two other heads. Therefore, no such arrangement is possible.
+
+---
+
+## In-class assignment
+
+The worksheet attached to the Week 3 in-class assignment is the eight-problem Week 2 homework sheet. Its questions and worked solutions are collected in [Homework, Week 2](../../../homework/week-2/week-2/).

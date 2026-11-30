@@ -43,6 +43,14 @@ image: ""
 
 ---
 
+- **Equality and strict inclusion in Exercise 1**  
+  Determine when each inclusion is an equality for every subset, and give strict examples.
+
+  - **Solution**  
+    Since $f(f^{-1}(B))=B\cap f(X)$, equality holds for every $B\subseteq Y$ precisely when $f$ is surjective. The set $f^{-1}(f(A))$ collects all points whose image equals that of some point in $A$. For an injection these points are exactly $A$. Conversely, equality for every singleton $A=\{x\}$ forces each fibre to contain at most one point. For both strict examples take $f:\{0,1\}\to\{0,1\}$ constant with value zero. With $A=\{0\}$ its saturation is $\{0,1\}$. With $B=\{1\}$ the image of its preimage is empty.
+
+---
+
 - **Exercise 2**
   Show that if $f\colon\mathbb R_{>0}\to\mathbb R_{>0}$ is invertible with inverse
   $$
@@ -155,6 +163,8 @@ image: ""
 ---
 
 - **Exercise 4**
+  Complete this in class if time permits, or as homework otherwise.
+
   Let $f\colon X\to Y$ be a function, and define
   $$
   \Phi\colon\mathcal P(Y)\to\mathcal P(X),
@@ -233,3 +243,28 @@ image: ""
     b\in f^{-1}(C)=\{a\}.
     $$
     Hence $b=a$. Therefore, $f$ is injective.
+
+---
+
+- **Exercise 5 (Euler–Venn diagrams and symbolic proofs)**  
+  Prove the following identities using diagrams and then using symbols alone.
+
+  1. $(A\mathbin{\Delta}B)\setminus C=(A\cup C)\mathbin{\Delta}(B\cup C)$.
+  2. $A\setminus(B\mathbin{\Delta}C)=(A\setminus(B\cup C))\cup(A\cap B\cap C)$.
+
+  - **Solution 5.1**  
+    The shaded regions in (a) belong to exactly one of $A,B$ and lie outside $C$. Those in (b) belong to $A$ and have equal membership in $B,C$.
+
+    ![Two three-set diagrams. In (a) the A-only and B-only regions are shaded. In (b) the A-only and triple-intersection regions are shaded.](./symmetric-difference.svg)
+
+    $$
+    \begin{aligned}
+    (A\cup C)\mathbin{\Delta}(B\cup C)
+    &=((A\cup C)\cap B^c\cap C^c)\cup((B\cup C)\cap A^c\cap C^c)\\
+    &=((A\cap B^c)\cup(B\cap A^c))\cap C^c\\
+    &=(A\mathbin{\Delta}B)\setminus C,\\[4pt]
+    A\setminus(B\mathbin{\Delta}C)
+    &=A\cap((B^c\cap C^c)\cup(B\cap C))\\
+    &=(A\setminus(B\cup C))\cup(A\cap B\cap C).
+    \end{aligned}
+    $$

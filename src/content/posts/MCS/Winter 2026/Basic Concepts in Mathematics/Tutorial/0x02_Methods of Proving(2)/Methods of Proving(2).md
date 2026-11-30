@@ -33,15 +33,15 @@ image: ""
 ---
 
 - **Exercise 3**  
-    A class contains $25$ students. It is known that among $3$ students, $2$ of them are friends. Show that there is a student with at least $12$ friends.
+    A class contains $25$ students. It is known that among any three students, at least two are friends. Show that there is a student with at least $12$ friends.
 
     - **Solution 3.1**  
         Case 1: All students are friends. Then each student has $24$ friends.  
-        Case 2: There are two students $x$ and $y$ such that $x$ is not a friend of $y$. Let $H$ consist of all students different from $x$ and $y$. Then $\#H=23$. Let $F_x=\left\{z\in H:z\text{ is a friend of }x\right\}$ and $F_y=\left\{z\in H:z\text{ is a friend of }y\right\}$. Note that $H=F_x\cup F_y$. Indeed, let $z\in H$. Then $z$ is a friend of $x$ or $z$ is a friend of $y$ since among $3$ students, $2$ of them are friends and $x$ is not a friend of $y$. Then $z\in F_x$ or $z\in F_y$ and then $z\in F_x\cup F_y$. Then we have  
+        Case 2: There are two students $x$ and $y$ such that $x$ is not a friend of $y$. Let $H$ consist of all students different from $x$ and $y$. Then $\#H=23$. Let $F_x=\left\{z\in H:z\text{ is a friend of }x\right\}$ and $F_y=\left\{z\in H:z\text{ is a friend of }y\right\}$. Note that $H=F_x\cup F_y$. Indeed, let $z\in H$. Then $z$ is a friend of $x$ or $z$ is a friend of $y$ since among any three students, at least two are friends and $x$ is not a friend of $y$. Then $z\in F_x$ or $z\in F_y$ and then $z\in F_x\cup F_y$. Then we have  
         $$
         \# H=\#(F_x\cup F_y)\leqslant \#F_x+\# F_y.
         $$
-        Suppose $\#F_x<12$ and $\# F_y<12$. Then $23=\# H\leqslant \#F_x+\# F_y=22$, which is a contradiction. Therefore, $\#F_x\geqslant 12$ or $\# F_y\geqslant 12$.
+        Suppose $\#F_x<12$ and $\# F_y<12$. Then $23=\# H\leqslant \#F_x+\# F_y\leqslant22$, which is a contradiction. Therefore, $\#F_x\geqslant 12$ or $\# F_y\geqslant 12$.
 
 ---
 
@@ -49,7 +49,15 @@ image: ""
     In each cell of an $m\times k$ rectangular array, there is a number. The sum of the numbers in each row and column is $1$. Show that $m=k$.
 
     - **Solution 4.1**  
-        Let $R_i$ be the sum of all numbers in row $i$ and $C_j$ be the sum of all numbers in column $j$. Then the sum of all the numbers in the array is $\sum_{i=1}^m r_i=\sum_{j=1}^kc_j$. Then  
+        Let $R_i$ be the sum of all numbers in row $i$ and $C_j$ be the sum of all numbers in column $j$. Then the sum of all the numbers in the array is $\sum_{i=1}^m R_i=\sum_{j=1}^kC_j$. Then  
         $$
-        m=\sum_{i=1}^m1=\sum_{i=1}^mr_i=\sum_{j=1}^kc_j=\sum_{j=1}^k1=k.
+        m=\sum_{i=1}^m1=\sum_{i=1}^mR_i=\sum_{j=1}^kC_j=\sum_{j=1}^k1=k.
         $$
+
+---
+
+- **Exercise 5**
+  A committee of $60$ people held $40$ meetings. Exactly $10$ members attended each meeting. Prove that two members met at least twice.
+
+  - **Solution 5.1**
+    Count incidences between meetings and unordered pairs of attendees. There are $40\binom{10}{2}=1800$ incidences and only $\binom{60}{2}=1770$ possible pairs. Some pair occurs at two different meetings.

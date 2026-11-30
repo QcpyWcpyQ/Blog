@@ -179,3 +179,31 @@ image: ""
        &-|B\cap C|-|B\cap D|.
     \end{aligned}
     $$
+
+---
+
+The combined Weeks 6–7 course notes continue the fifth homework on the next page with Problems 3 and 4.
+
+- **Problem 3**
+  Let $E$ and $F$ be sets with $A,C\subseteq E$ and $B,D\subseteq F$.
+
+  (a) Prove that $(A\times B)\cap(C\times D)=(A\cap C)\times(B\cap D)$.
+
+  (b) For finite $A,B,C,D$, express $|(A\times B)\cup(C\times D)|$ in terms of $|A|,|B|,|C|,|D|,|A\cap C|$, and $|B\cap D|$.
+
+  - **Solution 3.1**
+    An ordered pair $(x,y)$ belongs to both products exactly when $x\in A$, $y\in B$, $x\in C$, and $y\in D$. Regrouping the conditions gives $x\in A\cap C$ and $y\in B\cap D$. This proves the equality in both directions.
+
+  - **Solution 3.2**
+    By inclusion–exclusion for two finite sets, and by part (a),
+    $$
+    |(A\times B)\cup(C\times D)|=|A||B|+|C||D|-|A\cap C|\,|B\cap D|.
+    $$
+
+---
+
+- **Problem 4**
+  Let $D=\{(x,y)\in\mathbb R^2:x^2+y^2\leqslant1\}$. Prove that there are no sets $X,Y\subseteq\mathbb R$ such that $D=X\times Y$.
+
+  - **Solution 4.1**
+    Suppose $D=X\times Y$. Since $(1,0)\in D$, we have $1\in X$. Since $(0,1)\in D$, we also have $1\in Y$. The product would then contain $(1,1)$, but $1^2+1^2=2>1$. This contradiction rules out such a product.

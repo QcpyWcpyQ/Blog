@@ -8,6 +8,8 @@ draft: false
 image: ""
 ---
 
+Solve the following problems and be prepared to write a solution in class. The Moodle assignment asks students to prepare the solutions without uploading written answers.
+
 - **Problem 1**  
   Prove by induction that $6$ divides $7^n-1$ for every integer $n\ge1$.
 

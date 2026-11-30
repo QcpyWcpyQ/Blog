@@ -8,6 +8,22 @@ draft: false
 image: ""
 ---
 
+## Read — Find the mistake
+
+- **Problem**  
+  There are 101 points in a unit square, no three collinear. Prove that three of them form a triangle of area at most $1/100$.
+
+  **Proposed proof.** Choose one of the points $P$, join it to the other 100 points, and list the rays clockwise. Join each consecutive pair of endpoints, including the last and first. The argument claims that the resulting 100 triangles have disjoint interiors and total area at most one. It then applies the pigeonhole principle. Find the mistake.
+
+  - **Solution**  
+    If $P$ is an extreme point of the convex hull, the rays to the other points fit in an open half-plane. The closing triangle between the last and first rays overlaps triangles already counted. Thus the proposed area bound has not been established.
+
+    To prove the statement, partition the square into 50 vertical strips of width $1/50$, assigning boundary points to only one strip. One strip contains at least three points. Every triangle in a rectangle occupies at most half its area: fixing two vertices, the signed area is affine in the third, so the maximum absolute area occurs at a corner. Repeat for the other vertices. Three corners give half the rectangle's area. Thus the selected triangle has area at most $1/100$.
+
+---
+
+## Solve
+
 - **Problem 1**  
   One hundred numbers are arranged on a circle. Each number is equal to the arithmetic mean of its two neighbours. Prove that all the numbers are equal.
 

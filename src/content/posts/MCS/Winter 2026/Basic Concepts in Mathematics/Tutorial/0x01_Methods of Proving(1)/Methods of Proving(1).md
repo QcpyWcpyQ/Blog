@@ -128,3 +128,26 @@ An induction proof specifies a statement $P(n)$, proves the first case, and prov
     \frac{128^2-1}{3}=5461
     $$
     trominoes. Divisibility of the area by $3$ is necessary; the induction construction establishes that a tiling actually exists.
+
+---
+
+- **Exercise 4 (Lines with hair on one side)**
+  Several distinct lines divide the plane into regions. Each line has hair on one side. Prove that some region has the hair on every boundary edge pointing outside.
+
+  - **Solution 4.1**
+    For each region, count the lines on whose hairy side it lies. This count is constant throughout the region. Choose a region with the smallest count. If any edge had hair pointing into it, cross that edge away from the finitely many intersection points. This moves to the non-hairy side of exactly one line and leaves all other side choices unchanged. The adjacent region would have a smaller count. Thus every boundary edge has its hair outside.
+
+    The induction hint gives the same conclusion. Remove a line and take a region satisfying the condition for the remaining lines. If the restored line cuts that region, keep the part on its non-hairy side. Otherwise the original region still works.
+
+---
+
+- **Exercise 5 (Arithmetic and geometric means)**
+  For nonnegative real numbers $x_1,\ldots,x_n$, prove
+  $$
+  \frac{x_1+\cdots+x_n}{n}\ge\sqrt[n]{x_1\cdots x_n}.
+  $$
+
+  - **Solution 5.1**
+    For two terms the inequality follows from $(\sqrt{x_1}-\sqrt{x_2})^2\ge0$. If it holds for $m$ terms, split $2m$ terms into two groups with arithmetic means $a,b$. The geometric mean of all terms is at most $\sqrt{ab}\le(a+b)/2$. This proves the claim for powers of two, starting with one term.
+
+    For general $n$, let $\mu=(x_1+\cdots+x_n)/n$ and choose a power of two $N\ge n$. Append $N-n$ copies of $\mu$. The enlarged list still has mean $\mu$, so $\mu^N\ge(x_1\cdots x_n)\mu^{N-n}$. For $\mu>0$, divide and take the $n$th root. For $\mu=0$, every $x_i=0$. This is the arithmetic–geometric mean inequality.
