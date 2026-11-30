@@ -353,3 +353,173 @@ image: ""
     &=-5.
     \end{aligned}
     $$
+
+---
+
+## One-sided and infinite limits
+
+- **Proposition (Limits along sequences)**
+  Let $f:A\to\mathbb R$, and let $a$ be a limit point of $A$. If $\lim_{x\to a}f(x)=L$, then for every sequence $(a_n)$ in $A\setminus\{a\}$ with $a_n\to a$, we have $f(a_n)\to L$.
+
+---
+
+- **Exercise 1**
+  Prove that $\displaystyle\lim_{x\to0}\sin(1/x)$ does not exist.
+
+  - **Solution 1.1**
+    The zeros of $\sin t$ occur at $t=n\pi$, and its maxima occur at $t=(2n+\tfrac12)\pi$, for $n\in\mathbb Z$. Taking reciprocals gives two sequences of nonzero inputs tending to $0$. For $n\geqslant1$, set
+    $$
+    a_n=\frac1{n\pi},\qquad b_n=\frac1{(2n+\tfrac12)\pi}.
+    $$
+    If the limit existed, the proposition would give the same limit along both sequences. But
+    $$
+    \sin(1/a_n)=\sin(n\pi)=0,\qquad
+    \sin(1/b_n)=\sin\bigl((2n+\tfrac12)\pi\bigr)=1.
+    $$
+    The resulting limits are $0$ and $1$, a contradiction.
+
+    ![The sine wave and the increasingly rapid oscillations of sin(1/x) between −1 and 1](./sine-limits.svg)
+
+---
+
+- **Exercise 2**
+  Compute $\displaystyle\lim_{x\to0}x\sin(1/x)$.
+
+  - **Solution 2.1**
+    For every $x\ne0$, $|\sin(1/x)|\leqslant1$, so
+    $$
+    -|x|\leqslant x\sin(1/x)\leqslant|x|.
+    $$
+    The sine factor is bounded and the factor $x$ tends to zero. Hence the product tends to zero.
+
+    ![The oscillations of x sin(1/x) lie between the lines y=x and y=−x](./damped-sine.svg)
+
+---
+
+- **Definition (One-sided limits)**
+  The right-hand limit $\lim_{x\to a^+}f(x)=L$ means that for every $\varepsilon>0$ there is a $\delta>0$ such that for every $x$ in the domain,
+  $$
+  0<x-a<\delta\quad\Longrightarrow\quad |f(x)-L|<\varepsilon.
+  $$
+  Here $a<x<a+\delta$. For the left-hand limit $\lim_{x\to a^-}f(x)=L$, the corresponding condition is
+  $$
+  0<a-x<\delta\quad\Longrightarrow\quad |f(x)-L|<\varepsilon,
+  $$
+  with $a-\delta<x<a$.
+
+  ![Distinct left- and right-hand limits at a, with the value f(a) marked separately](./one-sided-limits.svg)
+
+- **Proposition (Two-sided limits)**
+  Suppose the domain approaches $a$ from both sides. Then $\lim_{x\to a}f(x)$ exists if and only if both one-sided limits exist and are equal.
+
+---
+
+- **Exercise 3**
+  Let $g:\mathbb R\to\mathbb R$ be given by
+  $$
+  g(x)=\begin{cases}
+  2-x,&x<-1,\\
+  x+2,&-1\leqslant x<1,\\
+  4,&x=1,\\
+  4-x,&x>1.
+  \end{cases}
+  $$
+
+  (a) Decide whether $\lim_{x\to-1}g(x)$ and $\lim_{x\to1}g(x)$ exist.
+
+  (b) Plot $g$.
+
+  - **Solution 3.1 (Part a)**
+    At $-1$ the two branches give
+    $$
+    \lim_{x\to-1^-}(2-x)=3,\qquad \lim_{x\to-1^+}(x+2)=1.
+    $$
+    The two-sided limit at $-1$ does not exist. At $1$,
+    $$
+    \lim_{x\to1^-}(x+2)=3=\lim_{x\to1^+}(4-x).
+    $$
+    Thus $\lim_{x\to1}g(x)=3$, while $g(1)=4$.
+
+  - **Solution 3.2 (Part b)**
+    The filled points mark $g(-1)=1$ and $g(1)=4$. The open circles mark the excluded endpoints $(-1,3)$ and $(1,3)$.
+
+    ![The four branches and endpoint values of g](./piecewise-limit.svg)
+
+---
+
+- **Exercise 4**
+  Determine whether $\displaystyle\lim_{x\to3}\frac{|x^2-9|}{x-3}$ exists.
+
+  - **Solution 4.1**
+    Recall that $|u|=u$ for $u\geqslant0$ and $|u|=-u$ for $u<0$. Since $x^2-9=(x-3)(x+3)$, its sign is negative between $-3$ and $3$ and positive outside that interval.
+
+    ![The portion of the parabola x squared minus nine below the horizontal axis is reflected to give its absolute value](./absolute-parabola.svg)
+
+    Just to the left of $3$, the quotient is $-(x+3)$. Just to the right, it is $x+3$. Therefore
+    $$
+    \lim_{x\to3^-}\frac{|x^2-9|}{x-3}=-6,\qquad
+    \lim_{x\to3^+}\frac{|x^2-9|}{x-3}=6.
+    $$
+    The two-sided limit does not exist.
+
+---
+
+- **Definition (Limits at infinity)**
+  We write $\lim_{x\to+\infty}f(x)=L$ if for every $\varepsilon>0$ there exists $N>0$ such that $x>N$ implies $|f(x)-L|<\varepsilon$ for all such domain points. For $\lim_{x\to-\infty}f(x)=L$, the corresponding condition is $x<-N$.
+
+  The sketch illustrates $\lim_{x\to-\infty}f(x)=L_1$ and $\lim_{x\to+\infty}f(x)=L_2$.
+
+  ![A curve approaching L₁ on the left and L₂ on the right](./horizontal-limits.svg)
+
+---
+
+- **Exercise 5**
+  Prove from the definition that $\displaystyle\lim_{x\to-\infty}\frac{x+1}{x^3+x}=0$.
+
+  - **Solution 5.1**
+    Let $\varepsilon>0$. For $x<-1$, both $x+1$ and $x^3+x$ are negative, so
+    $$
+    \left|\frac{x+1}{x^3+x}\right|
+    =\frac{-x-1}{-x^3-x}
+    <\frac{-x}{-x^3-x}
+    =\frac1{x^2+1}.
+    $$
+    For $0<\varepsilon\leqslant1$, the condition $1/(x^2+1)<\varepsilon$ is equivalent to $|x|>\sqrt{1/\varepsilon-1}$. On the negative half-line this means $x<-\sqrt{1/\varepsilon-1}$. Choose
+    $$
+    N=\begin{cases}
+    \max\{1,\sqrt{1/\varepsilon-1}\},&0<\varepsilon\leqslant1,\\
+    1,&\varepsilon>1.
+    \end{cases}
+    $$
+    In either case, $x<-N$ implies $\left|(x+1)/(x^3+x)\right|<\varepsilon$, as required.
+
+---
+
+- **Definition (Infinite limits)**
+  We write $\lim_{x\to a}f(x)=+\infty$ if for every $M>0$ there exists $\delta>0$ such that
+  $$
+  0<|x-a|<\delta\quad\Longrightarrow\quad f(x)>M
+  $$
+  for all $x$ in the domain. For $\lim_{x\to a}f(x)=-\infty$, the conclusion is $f(x)<-M$.
+
+  ![Both branches tend to negative infinity at a and to positive infinity at b](./vertical-limits.svg)
+
+---
+
+- **Exercise 6**
+  Prove from the definition that $\displaystyle\lim_{x\to-3}\frac{x+6}{(x+3)^2}=+\infty$.
+
+  - **Solution 6.1**
+    Let $M>0$. First restrict $|x+3|<1$. Then $-1<x+3<1$, so $2<x+6<4$. Thus for $x\ne-3$,
+    $$
+    \frac{x+6}{(x+3)^2}>\frac2{(x+3)^2}.
+    $$
+    The right-hand side exceeds $M$ when $0<|x+3|<\sqrt{2/M}$. Taking
+    $$
+    \delta=\min\{1,\sqrt{2/M}\}
+    $$
+    ensures that $0<|x+3|<\delta$ implies $(x+6)/(x+3)^2>M$.
+
+    The comparison $x+6>x+3$ also gives $(x+6)/(x+3)^2>1/(x+3)$. This lower bound is negative for $x<-3$, so it cannot give the required estimate on both sides.
+
+    ![The original quotient tends upward on both sides of −3, whereas its reciprocal comparison changes sign](./infinite-limit-comparison.svg)

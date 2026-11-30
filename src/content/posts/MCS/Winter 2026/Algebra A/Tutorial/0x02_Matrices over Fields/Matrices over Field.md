@@ -51,7 +51,7 @@ image: ""
 - **Problem 3**  
     Let $p(x)=2x^3+x^2+1$, $q(x)=2x^2+x+1$ and $r(x)=2x^2+2x$ be polynomials in $\mathbb Z_3[x]$, calculate $p(x)q(x)+r(x)$.
 
-    Compare $\deg(p(x)q(x))$ with $\deg(p(x))+\deg(q(x))$. Can we guarantee that these values are equal for any nonzero polynomials in $\mathbb Z_3[x]$?
+    Compare $\deg(p(x)q(x))$ with $\deg(p(x))+\deg(q(x))$. Can we guarantee that these values are equal for any nonzero polynomials in $\mathbb Z_3[x]$? What happens when $p$ and $q$ are viewed as polynomials in $\mathbb Z_4[x]$?
 
     - **Solution 3.1**  
         Suppose $p(x)=2x^3+x^2+1$, $q(x)=2x^2+x+1$ and $r(x)=2x^2+2x$ be polynomials in $\mathbb Z_3[x]$. Then we have  
