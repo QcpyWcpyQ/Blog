@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="295" viewBox="0 0 722 295" role="img" aria-labelledby="title desc">
+  <title id="title">Graphs of a continuous bijection and its inverse</title>
+  <desc id="desc">The graph of f runs from (0,0) to (1,1), excluding (1,1), and from (2,1) to (3,2), including both endpoints. The graph of its inverse runs from (0,0) to (1,1), excluding (1,1), and from (1,2) to (2,3), including both endpoints.</desc>
+  <rect width="722" height="295" fill="white"/>
+  <g font-family="Georgia, serif" font-size="17" fill="#242834">
+    <g transform="translate(66 244)">
+      <text x="78" y="-216" font-style="italic">y = f(x)</text>
+      <path d="M-14 0H238 M0 10V-170 M65 -4V4 M130 -4V4 M195 -4V4 M-4 -65H4 M-4 -130H4" fill="none" stroke="#7a8190"/>
+      <path d="M65 0V-65H0 M130 0V-65 M195 0V-130H0" stroke="#b6bfcc" stroke-dasharray="4 4" fill="none"/>
+      <g text-anchor="middle"><text x="-12" y="19">0</text><text x="65" y="21">1</text><text x="130" y="21">2</text><text x="195" y="21">3</text></g>
+      <g text-anchor="end"><text x="-9" y="-60">1</text><text x="-9" y="-125">2</text></g>
+      <g font-style="italic"><text x="243" y="6">x</text><text x="-4" y="-178">y</text></g>
+      <g stroke="#325589" stroke-width="2.4" fill="#325589">
+        <path d="M0 0L65 -65 M130 -65L195 -130" fill="none"/>
+        <circle cx="0" cy="0" r="4"/><circle cx="65" cy="-65" r="4.5" fill="white"/>
+        <circle cx="130" cy="-65" r="4"/><circle cx="195" cy="-130" r="4"/>
+      </g>
+    </g>
+    <g transform="translate(461 244)">
+      <text x="32" y="-216" font-style="italic">x = f⁻¹(y)</text>
+      <path d="M-14 0H176 M0 10V-208 M65 -4V4 M130 -4V4 M-4 -65H4 M-4 -130H4 M-4 -195H4" fill="none" stroke="#7a8190"/>
+      <path d="M0 -65H65 M0 -130H65V0 M0 -195H130V0" stroke="#b6bfcc" stroke-dasharray="4 4" fill="none"/>
+      <g text-anchor="middle"><text x="-12" y="19">0</text><text x="65" y="21">1</text><text x="130" y="21">2</text></g>
+      <g text-anchor="end"><text x="-9" y="-60">1</text><text x="-9" y="-125">2</text><text x="-9" y="-190">3</text></g>
+      <g font-style="italic"><text x="182" y="6">y</text><text x="-5" y="-216">x</text></g>
+      <g stroke="#325589" stroke-width="2.4" fill="#325589">
+        <path d="M0 0L65 -65 M65 -130L130 -195" fill="none"/>
+        <circle cx="0" cy="0" r="4"/><circle cx="65" cy="-65" r="4.5" fill="white"/>
+        <circle cx="65" cy="-130" r="4"/><circle cx="130" cy="-195" r="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

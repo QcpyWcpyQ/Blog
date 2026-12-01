@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 340" width="724" height="340" role="img" aria-labelledby="title desc">
+<title id="title">Sign neighborhoods in the supremum proof</title>
+<desc id="desc">Each row shows the sign information for its corresponding proof step. In the last row the point c minus half of delta belongs to both the negative interval from a to z and the positive neighborhood of c.</desc>
+<rect width="724" height="340" fill="white"/>
+<g font-family="Georgia, serif" font-size="15" fill="#242834">
+<text x="168" y="27" text-anchor="start" font-size="15" fill="#a63435">f &lt; 0</text>
+<path d="M128 21L157 21" stroke="#a63435" stroke-width="3" fill="none" />
+<text x="295" y="27" text-anchor="start" font-size="15" fill="#325589">f &gt; 0</text>
+<path d="M255 21L284 21" stroke="#325589" stroke-width="3" fill="none" />
+<text x="12" y="70" text-anchor="start" font-size="15" fill="#242834">1. Near a</text>
+<path d="M146 65L686 65" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M146 61L146 69" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M686 61L686 69" stroke="#7a8190" stroke-width="1" fill="none" />
+<text x="146" y="87" text-anchor="middle" font-size="15" fill="#242834">a</text>
+<text x="686" y="87" text-anchor="middle" font-size="15" fill="#242834">b</text>
+<text x="12" y="140" text-anchor="start" font-size="15" fill="#242834">2. Near b</text>
+<path d="M146 135L686 135" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M146 131L146 139" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M686 131L686 139" stroke="#7a8190" stroke-width="1" fill="none" />
+<text x="146" y="157" text-anchor="middle" font-size="15" fill="#242834">a</text>
+<text x="686" y="157" text-anchor="middle" font-size="15" fill="#242834">b</text>
+<text x="12" y="210" text-anchor="start" font-size="15" fill="#242834">3. If f(c) &lt; 0</text>
+<path d="M146 205L686 205" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M146 201L146 209" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M686 201L686 209" stroke="#7a8190" stroke-width="1" fill="none" />
+<text x="146" y="227" text-anchor="middle" font-size="15" fill="#242834">a</text>
+<text x="686" y="227" text-anchor="middle" font-size="15" fill="#242834">b</text>
+<text x="12" y="300" text-anchor="start" font-size="15" fill="#242834">4. If f(c) &gt; 0</text>
+<path d="M146 295L686 295" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M146 291L146 299" stroke="#7a8190" stroke-width="1" fill="none" />
+<path d="M686 291L686 299" stroke="#7a8190" stroke-width="1" fill="none" />
+<text x="146" y="317" text-anchor="middle" font-size="15" fill="#242834">a</text>
+<text x="686" y="317" text-anchor="middle" font-size="15" fill="#242834">b</text>
+<path d="M146 65L273 65" stroke="#a63435" stroke-width="3" fill="none" />
+<circle cx="146" cy="65" r="3.2" fill="#a63435"/>
+<path d="M211 61L211 69" stroke="#242834" stroke-width="1" fill="none" />
+<text x="211" y="87" text-anchor="middle" font-size="15" fill="#242834">a + δ/2</text>
+<path d="M273 61L273 69" stroke="#242834" stroke-width="1" fill="none" />
+<text x="273" y="87" text-anchor="middle" font-size="15" fill="#242834">a + δ</text>
+<path d="M532 135L686 135" stroke="#325589" stroke-width="3" fill="none" />
+<path d="M532 131L532 139" stroke="#242834" stroke-width="1" fill="none" />
+<text x="532" y="157" text-anchor="middle" font-size="15" fill="#242834">b − δ</text>
+<path d="M609 131L609 139" stroke="#242834" stroke-width="1" fill="none" />
+<text x="609" y="157" text-anchor="middle" font-size="15" fill="#242834">b − δ/2</text>
+<circle cx="686" cy="135" r="3.2" fill="#325589"/>
+<path d="M146 199L412 199" stroke="#a63435" stroke-width="3" fill="none" />
+<circle cx="412" cy="199" r="3.2" fill="#a63435"/>
+<text x="412" y="190" text-anchor="middle" font-size="15" fill="#a63435">z</text>
+<path d="M450 201L450 209" stroke="#242834" stroke-width="1" fill="none" />
+<text x="450" y="227" text-anchor="middle" font-size="15" fill="#242834">c</text>
+<path d="M379 201L379 209" stroke="#242834" stroke-width="1" fill="none" />
+<text x="379" y="227" text-anchor="middle" font-size="15" fill="#242834">c − δ/2</text>
+<path d="M146 289L412 289" stroke="#a63435" stroke-width="3" fill="none" />
+<circle cx="412" cy="289" r="3.2" fill="#a63435"/>
+<text x="412" y="280" text-anchor="middle" font-size="15" fill="#a63435">z</text>
+<path d="M450 291L450 299" stroke="#242834" stroke-width="1" fill="none" />
+<text x="450" y="317" text-anchor="middle" font-size="15" fill="#242834">c</text>
+<path d="M379 291L379 299" stroke="#242834" stroke-width="1" fill="none" />
+<text x="379" y="317" text-anchor="middle" font-size="15" fill="#242834">c − δ/2</text>
+<path d="M308 212L592 212" stroke="#a63435" stroke-width="3" fill="none" />
+<path d="M521 201L521 209" stroke="#242834" stroke-width="1" fill="none" />
+<text x="521" y="227" text-anchor="middle" font-size="15" fill="#242834">c + δ/2</text>
+<circle cx="521" cy="212" r="3.2" fill="#a63435"/>
+<path d="M308 302L592 302" stroke="#325589" stroke-width="3" fill="none" />
+<circle cx="379" cy="289" r="3.2" fill="#a63435"/>
+<circle cx="379" cy="302" r="3.2" fill="#325589"/>
+<path d="M379 285V307" stroke="#242834" stroke-width="1" fill="none" stroke-dasharray="2 2"/></g>
+</svg>

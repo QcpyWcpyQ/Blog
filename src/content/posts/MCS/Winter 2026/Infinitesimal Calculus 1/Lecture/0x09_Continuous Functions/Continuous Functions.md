@@ -52,6 +52,17 @@ image: ""
   =f\left(\lim_{n\to\infty}a_n\right).
   $$
 
+  - **Proof 3.1**
+    Suppose $f$ is continuous at $x_0$, and let $(a_n)$ be a sequence in $X$ converging to $x_0$. Given $\varepsilon>0$, choose $\delta>0$ as in Definition 1. Since $a_n\to x_0$, there exists $N$ such that $|a_n-x_0|<\delta$ for every $n\geqslant N$. For all such $n$, continuity gives $|f(a_n)-f(x_0)|<\varepsilon$. Thus $f(a_n)\to f(x_0)$.
+
+    Conversely, assume that $f(a_n)\to f(x_0)$ for every sequence $(a_n)$ in $X$ converging to $x_0$. If $f$ were discontinuous at $x_0$, there would be some $\varepsilon_0>0$ such that for every $n\geqslant 1$, taking $\delta=1/n$, we could choose $a_n\in X$ with
+    $$
+    |a_n-x_0|<\frac1n
+    \qquad\text{and}\qquad
+    |f(a_n)-f(x_0)|\geqslant\varepsilon_0.
+    $$
+    The first inequality gives $a_n\to x_0$, while the second contradicts $f(a_n)\to f(x_0)$. Hence $f$ is continuous at $x_0$.
+
 ---
 
 - **Theorem 4 (Algebra of continuous functions)**
@@ -60,7 +71,31 @@ image: ""
   1. The sum $f+g$ and the product $fg$ are continuous at $x_0$.
   2. If $f(x_0)\ne0$, then $g/f$ is continuous at $x_0$.
 
-  The proof follows directly from the algebra of limits and is left as an exercise.
+  - **Proof 4.1**
+    If $x_0$ is isolated in $X$, each of the stated functions is continuous there by Definition 2, with $g/f$ defined at $x_0$ when $f(x_0)\ne0$.
+
+    Now suppose $x_0$ is a limit point of $X$. By continuity, $f(x)\to f(x_0)$ and $g(x)\to g(x_0)$ as $x\to x_0$.
+
+    1. The sum and product laws for limits give
+       $$
+       \begin{aligned}
+       \lim_{x\to x_0}(f+g)(x)&=f(x_0)+g(x_0)=(f+g)(x_0),\\
+       \lim_{x\to x_0}(fg)(x)&=f(x_0)g(x_0)=(fg)(x_0).
+       \end{aligned}
+       $$
+       By Definition 2, $f+g$ and $fg$ are continuous at $x_0$.
+
+    2. Suppose $f(x_0)\ne0$. By continuity, there exists $\delta>0$ such that $|f(x)-f(x_0)|<|f(x_0)|/2$ whenever $x\in X$ and $|x-x_0|<\delta$. For such $x$,
+       $$
+       |f(x)|\geqslant |f(x_0)|-|f(x)-f(x_0)|>\frac{|f(x_0)|}{2}>0.
+       $$
+       Hence $g/f$ is defined throughout this neighborhood in $X$. The quotient law gives
+       $$
+       \lim_{x\to x_0}\frac{g(x)}{f(x)}
+       =\frac{g(x_0)}{f(x_0)}
+       =\left(\frac{g}{f}\right)(x_0),
+       $$
+       so $g/f$ is continuous at $x_0$.
 
 ---
 
@@ -86,4 +121,220 @@ image: ""
      $$
      f(x)=e^x=\exp(x)=\sum_{n=0}^{\infty}\frac{x^n}{n!},
      $$
-     is continuous on $\mathbb R$. We will prove this in the next class.
+     is continuous on $\mathbb R$. Proposition 7 gives the proof.
+
+- **Remark 5.2**
+  If $f$ and $g$ are continuous on $X$, then $f+g$, $fg$, and every scalar multiple $cf$ are continuous on $X$. The quotient $f/g$ is continuous on
+  $$
+  \widetilde X=\{x\in X:g(x)\ne0\}.
+  $$
+  Taking $f$ and $g$ to be polynomials gives the rational functions in Example 5.1.
+
+- **Lemma 5.3**
+  If $g$ is bounded on $(a,b)$ and $x_0\in(a,b)$, then
+  $$
+  \lim_{x\to x_0}(x-x_0)g(x)=0.
+  $$
+
+  - **Proof 5.3.1**
+    Choose $M>0$ such that $|g(x)|\leqslant M$ on $(a,b)$. Then
+    $$
+    0\leqslant |(x-x_0)g(x)|\leqslant M|x-x_0|.
+    $$
+    The right-hand side tends to zero as $x\to x_0$, so the squeeze theorem gives the result.
+
+---
+
+- **Definition 6 (Composition of functions)**
+  Let $X,Y\subseteq\mathbb R$, $f\colon X\to Y$, and $g\colon Y\to\mathbb R$. Their composition is the function $h=g\circ f\colon X\to\mathbb R$ given by $h(x)=g(f(x))$.
+  $$
+  \begin{array}{ccc}
+  X & \xrightarrow{\ f\ } & Y\\
+  & {\scriptstyle h}\searrow & \big\downarrow{\scriptstyle g}\\
+  && \mathbb R
+  \end{array}
+  $$
+
+- **Proposition 6.1 (Continuity of a composition)**
+  Suppose $f$ is continuous at $x_0\in X$ and $g$ is continuous at $y_0=f(x_0)\in Y$. Then $h=g\circ f$ is continuous at $x_0$.
+
+  - **Proof 6.1.1**
+    Let $\varepsilon>0$. By continuity of $g$ at $y_0$, choose $\delta_1>0$ such that, for $y\in Y$,
+    $$
+    |y-y_0|<\delta_1\implies |g(y)-g(y_0)|<\varepsilon.
+    $$
+    Now use $\delta_1$ as the tolerance for $f$ at $x_0$. There exists $\delta_2>0$ such that, for $x\in X$,
+    $$
+    |x-x_0|<\delta_2\implies |f(x)-f(x_0)|<\delta_1.
+    $$
+    Take $\delta=\delta_2$. Whenever $|x-x_0|<\delta$, the first implication applies to $y=f(x)$ and gives
+    $$
+    |h(x)-h(x_0)|=|g(f(x))-g(f(x_0))|<\varepsilon.
+    $$
+
+---
+
+- **Proposition 7 (Continuity of the exponential function)**
+  The function $\exp\colon\mathbb R\to\mathbb R$ is continuous on $\mathbb R$. Recall that
+  $$
+  \begin{aligned}
+  \exp(x)&=\sum_{n=0}^{\infty}\frac{x^n}{n!},&
+  \exp(x_1+x_2)&=\exp(x_1)\exp(x_2),\\
+  \exp(0)&=1,&
+  \exp(1)&=e=\lim_{n\to\infty}\left(1+\frac1n\right)^n.
+  \end{aligned}
+  $$
+  In particular, $\exp(x)\exp(-x)=1$, so $\exp(x)\ne0$ and $\exp(-x)=1/\exp(x)$. Also, $\exp(x)=\exp(x/2)^2>0$, and $\exp(nx)=\exp(x)^n$ for $n\in\mathbb N$.
+
+  - **Proof 7.1**
+    Fix $x_0\in\mathbb R$. Every real number is a limit point of $\mathbb R$, so we must show that $\exp(x)\to\exp(x_0)$ as $x\to x_0$. By the addition formula,
+    $$
+    \exp(x)=\exp(x-x_0)\exp(x_0).
+    $$
+    Since $\exp(x_0)$ is a positive constant, it suffices to show that $\exp(h)\to1$ as $h\to0$, where $h=x-x_0$.
+
+    To see why this change of variable works, write $x=x_0+h$. In general,
+    $$
+    \lim_{x\to x_0}f(x)=\ell
+    \iff
+    \lim_{h\to0}f(x_0+h)=\ell.
+    $$
+    Indeed, for each $\varepsilon>0$, the same $\delta>0$ works in both directions. For $x=x_0+h$ in the domain of $f$, the conditions $0<|x-x_0|<\delta$ and $0<|h|<\delta$ coincide, as do $|f(x)-\ell|$ and $|f(x_0+h)-\ell|$.
+
+    Separate the constant term of the series and set $k=n-1$. This gives
+    $$
+    \begin{aligned}
+    \exp(h)
+    &=1+\sum_{n=1}^{\infty}\frac{h^n}{n!}
+      =1+h\sum_{n=1}^{\infty}\frac{h^{n-1}}{n!}\\
+    &=1+h\,g(h),\qquad
+    g(h)=\sum_{k=0}^{\infty}\frac{h^k}{(k+1)!}.
+    \end{aligned}
+    $$
+    For $|h|<1$, we have $|h|^k\leqslant1$ for every $k\geqslant0$. Hence
+    $$
+    |g(h)|\leqslant\sum_{k=0}^{\infty}\frac{|h|^k}{(k+1)!}
+    \leqslant\sum_{k=0}^{\infty}\frac1{(k+1)!}
+    =e-1<e.
+    $$
+    Thus $g$ is bounded on $(-1,1)$. Lemma 5.3 gives $h\,g(h)\to0$ as $h\to0$. It follows that $\exp(h)\to1$ and therefore $\exp(x)\to\exp(x_0)$.
+
+- **Question 7.2**
+  Where are $e^x$, $\sqrt{x}$, $\sqrt[n]{x}$, $\sin x$, and $\cos x$ continuous? On what domain is the following function continuous?
+  $$
+  F(x)=\frac{1+x+xe^{x^2+3}}{e^{\frac{\sqrt{x}}{x^2+1}}}.
+  $$
+
+  - **Solution 7.2.1**
+    Proposition 7 proves that $e^x$ is continuous on $\mathbb R$.
+
+    For a positive integer $n$, the $n$th root is continuous on $[0,\infty)$. Indeed, if $x\geqslant y\geqslant0$, put $u=\sqrt[n]{y}$ and $v=\sqrt[n]{x}-u$. Since $(u+v)^n\geqslant u^n+v^n$, we have
+    $$
+    |\sqrt[n]{x}-\sqrt[n]{y}|^n\leqslant |x-y|.
+    $$
+    Interchanging $x$ and $y$ covers the other order. Thus $\delta=\varepsilon^n$ works at every point of $[0,\infty)$, including zero. This is the full real domain for even $n$, in particular for $\sqrt{x}$. For odd $n$, the identity $\sqrt[n]{-x}=-\sqrt[n]{x}$ also gives continuity on $(-\infty,0)$, and $|\sqrt[n]{x}|=|x|^{1/n}$ gives continuity at zero from both sides.
+
+    Both $\sin x$ and $\cos x$ are continuous on $\mathbb R$. The difference identities and $|\sin t|\leqslant |t|$ give
+    $$
+    \begin{aligned}
+    |\sin x-\sin y|&=2\left|\cos\frac{x+y}{2}\sin\frac{x-y}{2}\right|\leqslant |x-y|,\\
+    |\cos x-\cos y|&=2\left|\sin\frac{x+y}{2}\sin\frac{x-y}{2}\right|\leqslant |x-y|.
+    \end{aligned}
+    $$
+
+    The domain of $F$ is $[0,\infty)$ because of $\sqrt{x}$. On this domain $x^2+1>0$, so $\sqrt{x}/(x^2+1)$ is continuous. By Proposition 6.1, both exponential expressions in $F$ are continuous. The numerator is therefore continuous, and the denominator is strictly positive. Theorem 4 gives continuity of $F$ on all of $[0,\infty)$.
+
+- **Example 7.3**
+  Find the domain of $f$ and determine where it is continuous.
+  $$
+  f(x)=\frac{\displaystyle\exp\!\left(\frac{x^2+e^{(x^2-3)/(x^2+1)}}{x+3}\right)}{e^x-1}.
+  $$
+
+  - **Solution 7.3.1**
+    Since $x^2+1>0$ for every real $x$, the inner exponent $(x^2-3)/(x^2+1)$ is continuous on $\mathbb R$. The exponent of the outer exponential is continuous wherever $x+3\ne0$, so the numerator is continuous for $x\ne-3$. The denominator is continuous and vanishes exactly when $x=0$. By Theorem 4 and Proposition 6.1, $f$ is continuous on its entire domain
+    $$
+    X=\mathbb R\setminus\{-3,0\}.
+    $$
+
+---
+
+- **Question 8 (Continuity of the inverse function)**
+  Does every continuous bijection have a continuous inverse? Consider $X=[0,1)\cup[2,3]$ and the function $f\colon X\to[0,2]$ defined by
+  $$
+  f(x)=
+  \begin{cases}
+  x,   & x\in[0,1),\\
+  x-1, & x\in[2,3].
+  \end{cases}
+  $$
+  Is $f$ bijective? Is $f$ continuous on $X$? Is $f^{-1}$ continuous on $[0,2]$?
+
+  - **Solution 8.1**
+    The first branch maps $[0,1)$ bijectively onto $[0,1)$, and the second maps $[2,3]$ bijectively onto $[1,2]$. These ranges are disjoint and cover $[0,2]$, so $f$ is bijective. It is also continuous on $X$. Each branch is linear, and every point of $X$ has a neighborhood in $X$ contained in its own branch.
+
+    Solving for $x$ on each branch gives
+    $$
+    f^{-1}(y)=
+    \begin{cases}
+    y,   & y\in[0,1),\\
+    y+1, & y\in[1,2].
+    \end{cases}
+    $$
+
+    ![Graphs of the bijection and its inverse. The inverse has an open endpoint at (1,1) and a filled endpoint at (1,2).](./inverse-continuity.svg)
+
+    As $y$ approaches $1$ from the left, $f^{-1}(y)=y$ approaches $1$, whereas $f^{-1}(1)=2$. Thus $f^{-1}$ is discontinuous at $1$.
+
+---
+
+## Three theorems on continuous functions on a closed interval
+
+- **Theorem 9 (Bolzano's theorem)**
+  Let $a<b$, and let $f\colon[a,b]\to\mathbb R$ be continuous. If $f(a)f(b)<0$, then there exists $c\in(a,b)$ such that $f(c)=0$.
+
+  - **Proof 9.1**
+    Assume $f(a)<0<f(b)$. If the signs are reversed, apply the same argument to $-f$, which has the same zeros as $f$. Define
+    $$
+    A=\{z\in[a,b]: f(x)<0\text{ for every }x\in[a,z]\}.
+    $$
+    Since $a\in A$ and $b$ is an upper bound for $A$, the supremum $c=\sup A$ exists and belongs to $[a,b]$.
+
+    1. **Show that $c>a$.** By continuity at $a$, take $\varepsilon=-f(a)/2>0$ and choose $0<\delta<b-a$ such that
+       $$
+       x\in[a,a+\delta)\implies f(x)<f(a)+\varepsilon=\frac{f(a)}2<0.
+       $$
+       Thus $a+\delta/2\in A$, so $c\geqslant a+\delta/2>a$.
+
+    2. **Show that $c<b$.** Continuity at $b$ gives $0<\delta<b-a$ such that $f(x)>f(b)/2>0$ on $(b-\delta,b]$. If $c=b$, then $b-\delta/2<c=\sup A$. There must be some $z\in A$ with $b-\delta/2<z\leqslant b$. Since $b-\delta/2\in[a,z]$, the definition of $A$ gives $f(b-\delta/2)<0$, contradicting positivity there. Hence $c\in(a,b)$.
+
+    3. **Rule out $f(c)<0$.** If $f(c)<0$, continuity gives $0<\delta<\min\{c-a,b-c\}$ such that $f(x)<f(c)/2<0$ whenever $|x-c|<\delta$. Choose $z\in A$ with $c-\delta/2<z\leqslant c$. By definition, $f<0$ on $[a,z]$. The neighborhood of $c$ gives $f<0$ on $[z,c+\delta/2]$ as well. Thus $c+\delta/2\in A$, contradicting the fact that $c$ is an upper bound for $A$.
+
+    4. **Exercise.** Rule out $f(c)>0$ and finish the proof.
+
+       **Solution.** Suppose $f(c)>0$. Take $\varepsilon=f(c)/2$. By continuity at $c$, choose $0<\delta<\min\{c-a,b-c\}$ such that
+       $$
+       |x-c|<\delta\implies |f(x)-f(c)|<\frac{f(c)}2
+       \implies f(x)>\frac{f(c)}2>0.
+       $$
+       In particular, $f(c-\delta/2)>0$. But $c-\delta/2<c=\sup A$, so $c-\delta/2$ is not an upper bound for $A$. Choose $z\in A$ with
+       $$
+       c-\frac{\delta}{2}<z\leqslant c.
+       $$
+       Then $c-\delta/2\in[a,z]$, and the definition of $A$ forces $f(c-\delta/2)<0$. This contradicts the positive value at the same point. Steps 3 and 4 now give $f(c)=0$, and Steps 1 and 2 place this zero in $(a,b)$.
+
+    ![The sign neighborhoods used in the four steps of the supremum proof. In Step 4 the point c − δ/2 lies both in the positive neighborhood of c and in the negative interval ending at z.](./bolzano-proof.svg)
+
+- **Example 9.2**
+  The interval hypothesis is essential. The function $f(x)=1/x$ is continuous on $[-1,1]\setminus\{0\}$, and $f(-1)=-1<0<1=f(1)$. Yet $1/x$ is nonzero at every point of its domain.
+
+- **Application 9.3**
+  Prove that there exists a positive real number $c$ such that $c^5=0.7$.
+
+  - **Solution 9.3.1**
+    Let $f(x)=x^5-0.7$ on $[0,2]$. This polynomial is continuous, and
+    $$
+    f(0)=-0.7<0,\qquad f(2)=2^5-0.7=31.3>0.
+    $$
+    By Bolzano's theorem, some $c\in(0,2)$ satisfies $f(c)=0$. Hence $c>0$ and $c^5=0.7$.
+
+  ![Endpoint sign changes for continuous functions on an interval, the reciprocal on a punctured interval, and the positive zero of x to the fifth power minus 0.7.](./bolzano-examples.svg)
