@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="208" viewBox="0 0 330 208" role="img" aria-labelledby="title desc">
+  <title id="title">Directed routes between four vertices</title>
+  <desc id="desc">A has an arrow to B and an arrow to C. Both B and C have an arrow to D. The outer arrow leads from D to A.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 9 8" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4 0 8Z" fill="#23658b"/>
+    </marker>
+  </defs>
+  <rect width="330" height="208" fill="white"/>
+  <g fill="none" stroke="#23658b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M123 41 64 88"/>
+    <path d="M149 41 209 88"/>
+    <path d="M64 115 123 163"/>
+    <path d="M209 115 149 163"/>
+    <path d="M155 177H257Q269 177 269 165V43Q269 31 257 31H155"/>
+  </g>
+  <g fill="#22394b" font-family="Georgia,serif" font-style="italic" font-size="24" text-anchor="middle">
+    <text x="136" y="39">A</text>
+    <text x="51" y="109">B</text>
+    <text x="222" y="109">C</text>
+    <text x="136" y="185">D</text>
+  </g>
+</svg>
