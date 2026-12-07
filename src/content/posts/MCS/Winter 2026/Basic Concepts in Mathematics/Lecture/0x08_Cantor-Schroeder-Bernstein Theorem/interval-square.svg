@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="529" height="175" viewBox="0 0 529 175" role="img" aria-labelledby="title">
+<title id="title">Two injections between the interval and the square</title>
+<rect width="529" height="175" fill="white"/>
+<g font-family="Georgia, serif">
+<text x="138" y="22" font-size="17" fill="#25394b" text-anchor="middle">Interval → square</text>
+<path d="M266 15 L266 163" stroke="#d9dfe3" stroke-width="1"/>
+<text x="402" y="22" font-size="17" fill="#25394b" text-anchor="middle">Square → interval</text>
+<circle cx="40" cy="56" r="3" stroke="#21618a" stroke-width="1.6" fill="white"/>
+<circle cx="137" cy="56" r="3" stroke="#21618a" stroke-width="1.6" fill="white"/>
+<path d="M44 56 L133 56" stroke="#21618a" stroke-width="2"/>
+<circle cx="96" cy="56" r="3" stroke="#a44036" stroke-width="1.6" fill="#a44036"/>
+<text x="97" y="44" font-size="15" fill="#a44036" text-anchor="middle">x</text>
+<path d="M116 65 L151 94" stroke="#98a6af" stroke-width="1.5"/>
+<path d="m145 92 8 4 -3 -8" fill="#98a6af"/>
+<rect x="151" y="49" width="85" height="85" fill="#f0f5f8" stroke="#21618a" stroke-dasharray="4 3"/>
+<path d="M151 91.5 L236 91.5" stroke="#21618a" stroke-width="1.8"/>
+<circle cx="200" cy="91.5" r="3" stroke="#a44036" stroke-width="1.6" fill="#a44036"/>
+<text x="194" y="116" font-size="15" fill="#a44036" text-anchor="middle">(x, ½)</text>
+<text x="136" y="158" font-size="16" fill="#25394b" text-anchor="middle">x ↦ (x, ½)</text>
+<text x="312" y="56" font-size="16" fill="#21618a" text-anchor="middle">x = 0.</text>
+<text x="356" y="56" font-size="17" fill="#21618a" text-anchor="middle">1</text>
+<text x="390" y="56" font-size="17" fill="#21618a" text-anchor="middle">2</text>
+<text x="424" y="56" font-size="17" fill="#21618a" text-anchor="middle">3</text>
+<text x="458" y="56" font-size="17" fill="#21618a" text-anchor="middle">5</text>
+<text x="493" y="56" font-size="17" fill="#21618a" text-anchor="middle">…</text>
+<text x="312" y="87" font-size="16" fill="#a44036" text-anchor="middle">y = 0.</text>
+<text x="356" y="87" font-size="17" fill="#a44036" text-anchor="middle">2</text>
+<text x="390" y="87" font-size="17" fill="#a44036" text-anchor="middle">3</text>
+<text x="424" y="87" font-size="17" fill="#a44036" text-anchor="middle">5</text>
+<text x="458" y="87" font-size="17" fill="#a44036" text-anchor="middle">5</text>
+<text x="493" y="87" font-size="17" fill="#a44036" text-anchor="middle">…</text>
+<path d="M294 104 L506 104" stroke="#c9d2d9" stroke-width="1"/>
+<text x="323" y="134" font-size="16" fill="#25394b" text-anchor="middle">h = 0.</text>
+<text x="355" y="134" font-size="17" fill="#21618a" text-anchor="middle">1</text>
+<text x="368" y="134" font-size="17" fill="#a44036" text-anchor="middle">2</text>
+<text x="388" y="134" font-size="17" fill="#21618a" text-anchor="middle">2</text>
+<text x="401" y="134" font-size="17" fill="#a44036" text-anchor="middle">3</text>
+<text x="421" y="134" font-size="17" fill="#21618a" text-anchor="middle">3</text>
+<text x="434" y="134" font-size="17" fill="#a44036" text-anchor="middle">5</text>
+<text x="454" y="134" font-size="17" fill="#21618a" text-anchor="middle">5</text>
+<text x="467" y="134" font-size="17" fill="#a44036" text-anchor="middle">5</text>
+<text x="493" y="134" font-size="17" fill="#25394b" text-anchor="middle">…</text>
+</g></svg>

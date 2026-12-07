@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="214" viewBox="0 0 584 214" role="img">
+  <title>Absolute value at the origin</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M24 170 L562 170"/>
+  <path class="axis" d="M556 167 l6 3 -6 3"/>
+  <path class="axis" d="M279 191 L279 14"/>
+  <path class="axis" d="M276 20 l3 -6 3 6"/>
+  <text x="571" y="176" text-anchor="middle">x</text>
+  <text x="292" y="22" text-anchor="middle">y</text>
+  <path class="curve" d="M100 29 L279 170 L458 29"/>
+  <circle class="closed" cx="279" cy="170" r="4.4"/>
+  <text x="266" y="191" text-anchor="middle">0</text>
+  <text x="140" y="71" text-anchor="end">y = −x</text>
+  <text x="418" y="82" text-anchor="start">y = x</text>
+</svg>

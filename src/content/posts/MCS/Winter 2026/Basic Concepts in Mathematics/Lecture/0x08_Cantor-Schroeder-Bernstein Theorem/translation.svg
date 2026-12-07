@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="162" viewBox="0 0 410 162" role="img" aria-labelledby="title">
+<title id="title">Translating a shape by the same vector at every point</title>
+<rect width="410" height="162" fill="white"/>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#21618a"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#a44036"/></marker><marker id="ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#25394b"/></marker></defs>
+<g font-family="Georgia, serif">
+<path d="M82 112 C72 82 91 53 124 57 C147 38 171 57 186 73 C206 91 194 119 170 123 C144 150 98 141 82 112 Z" fill="#edf4f8" stroke="#21618a" stroke-width="1.7" stroke-linejoin="round"/>
+<g transform="translate(110 -26)"><path d="M82 112 C72 82 91 53 124 57 C147 38 171 57 186 73 C206 91 194 119 170 123 C144 150 98 141 82 112 Z" fill="#f7eeeb" stroke="#a44036" stroke-width="1.7" stroke-linejoin="round"/></g>
+<line x1="124" y1="57" x2="234" y2="31" stroke="white" stroke-width="4.6"/>
+<line x1="124" y1="57" x2="234" y2="31" stroke="#25394b" stroke-width="1.55" marker-end="url(#ink)"/>
+<circle cx="124" cy="57" r="4" fill="#21618a" stroke="#21618a" stroke-width="1.8"/>
+<line x1="175" y1="96" x2="285" y2="70" stroke="white" stroke-width="4.6"/>
+<line x1="175" y1="96" x2="285" y2="70" stroke="#25394b" stroke-width="1.55" marker-end="url(#ink)"/>
+<circle cx="175" cy="96" r="4" fill="#21618a" stroke="#21618a" stroke-width="1.8"/>
+<line x1="112" y1="132" x2="222" y2="106" stroke="white" stroke-width="4.6"/>
+<line x1="112" y1="132" x2="222" y2="106" stroke="#25394b" stroke-width="1.55" marker-end="url(#ink)"/>
+<circle cx="112" cy="132" r="4" fill="#21618a" stroke="#21618a" stroke-width="1.8"/>
+<text x="68" y="127" font-size="18" fill="#21618a" text-anchor="middle" font-style="italic">A</text>
+<text x="309" y="83" font-size="18" fill="#a44036" text-anchor="start" font-style="normal">Tᵥ(A)</text>
+<text x="174" y="33" font-size="18" fill="#25394b" text-anchor="middle" font-style="italic">v</text>
+</g>
+</svg>

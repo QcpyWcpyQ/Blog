@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="117" viewBox="0 0 584 117" role="img">
+  <title>Opposite signs when a and b are positive</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M40 64 L545 64"/>
+  <path class="axis" d="M539 61 l6 3 -6 3"/>
+  <path class="axis" d="M118 60 L118 69"/>
+  <text x="118" y="91" text-anchor="middle">−b</text>
+  <path class="axis" d="M284 60 L284 69"/>
+  <text x="284" y="91" text-anchor="middle">0</text>
+  <path class="axis" d="M406 60 L406 69"/>
+  <text x="406" y="91" text-anchor="middle">a</text>
+  <path class="axis" d="M450 60 L450 69"/>
+  <text x="450" y="91" text-anchor="middle">b</text>
+  <path class="curve" d="M118 46 v-7 H284 v7"/>
+  <text x="201" y="29" text-anchor="middle">|b|</text>
+  <path class="curve" d="M284 46 v-7 H406 v7"/>
+  <text x="345" y="29" text-anchor="middle">|a|</text>
+</svg>

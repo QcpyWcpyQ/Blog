@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="267" viewBox="0 0 608 267" role="img" aria-labelledby="title">
+<title id="title">Moving reciprocal circles inwards while fixing the origin</title>
+<rect width="608" height="267" fill="white"/>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#21618a"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#a44036"/></marker><marker id="ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#25394b"/></marker></defs>
+<g font-family="Georgia, serif">
+<circle cx="149" cy="127" r="94" fill="#f7f9fa" stroke="#21618a" stroke-width="2"/>
+<circle cx="149" cy="127" r="47" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<circle cx="149" cy="127" r="31.3333" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<circle cx="149" cy="127" r="23.5" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<line x1="149" y1="127" x2="230.406" y2="80" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="230.406" cy="80" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="238.406" y="77" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">a</text>
+<line x1="149" y1="127" x2="106.404" y2="146.863" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="106.404" cy="146.863" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="97.4035" y="142.863" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">b</text>
+<line x1="149" y1="127" x2="160.738" y2="156.052" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="160.738" cy="156.052" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="170.738" y="168.052" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">c</text>
+<circle cx="149" cy="127" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<text x="149" y="18" font-size="18" fill="#25394b" text-anchor="middle" font-style="normal">Closed unit disc</text>
+<circle cx="458" cy="127" r="94" fill="#f7f9fa" stroke="#758592" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="458" cy="127" r="47" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<circle cx="458" cy="127" r="31.3333" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<circle cx="458" cy="127" r="23.5" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<circle cx="458" cy="127" r="18.8" fill="none" stroke="#21618a" stroke-width="1.2"/>
+<line x1="458" y1="127" x2="498.703" y2="103.5" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="498.703" cy="103.5" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="506.703" y="100.5" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">a′</text>
+<line x1="458" y1="127" x2="429.602" y2="140.242" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="429.602" cy="140.242" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="420.602" y="136.242" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">b′</text>
+<line x1="458" y1="127" x2="466.803" y2="148.789" stroke="#758592" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="466.803" cy="148.789" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="476.803" y="160.789" font-size="16" fill="#a44036" text-anchor="middle" font-style="italic">c′</text>
+<circle cx="458" cy="127" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<text x="458" y="18" font-size="18" fill="#25394b" text-anchor="middle" font-style="normal">Open unit disc</text>
+<line x1="264" y1="127" x2="339" y2="127" stroke="#25394b" stroke-width="1.7" marker-end="url(#ink)"/>
+<text x="301" y="114" font-size="20" fill="#25394b" text-anchor="middle" font-style="italic">F</text>
+<text x="114" y="254" font-size="17" fill="#25394b" text-anchor="middle" font-style="normal">Radius</text>
+<text x="211" y="254" font-size="17" fill="#25394b" text-anchor="middle" font-style="normal">a: 1 → ½</text>
+<text x="314" y="254" font-size="17" fill="#25394b" text-anchor="middle" font-style="normal">b: ½ → ⅓</text>
+<text x="420" y="254" font-size="17" fill="#25394b" text-anchor="middle" font-style="normal">c: ⅓ → ¼</text>
+</g>
+</svg>

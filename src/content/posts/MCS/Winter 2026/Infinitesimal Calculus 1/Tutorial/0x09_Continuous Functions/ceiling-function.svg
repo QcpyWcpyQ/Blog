@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="235" viewBox="0 0 584 235" role="img">
+  <title>The ceiling function</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M24 131 L562 131"/>
+  <path class="axis" d="M556 128 l6 3 -6 3"/>
+  <path class="axis" d="M282 212 L282 14"/>
+  <path class="axis" d="M279 20 l3 -6 3 6"/>
+  <text x="571" y="137" text-anchor="middle">x</text>
+  <text x="295" y="22" text-anchor="middle">y</text>
+  <path class="curve" d="M78 195 L146 195"/>
+  <circle class="open" cx="78" cy="195" r="4.4"/>
+  <circle class="closed" cx="146" cy="195" r="4.4"/>
+  <path class="curve" d="M146 163 L214 163"/>
+  <circle class="open" cx="146" cy="163" r="4.4"/>
+  <circle class="closed" cx="214" cy="163" r="4.4"/>
+  <path class="curve" d="M214 131 L282 131"/>
+  <circle class="open" cx="214" cy="131" r="4.4"/>
+  <circle class="closed" cx="282" cy="131" r="4.4"/>
+  <path class="curve" d="M282 99 L350 99"/>
+  <circle class="open" cx="282" cy="99" r="4.4"/>
+  <circle class="closed" cx="350" cy="99" r="4.4"/>
+  <path class="curve" d="M350 67 L418 67"/>
+  <circle class="open" cx="350" cy="67" r="4.4"/>
+  <circle class="closed" cx="418" cy="67" r="4.4"/>
+  <path class="curve" d="M418 35 L486 35"/>
+  <circle class="open" cx="418" cy="35" r="4.4"/>
+  <circle class="closed" cx="486" cy="35" r="4.4"/>
+  <path class="axis" d="M146 134 L146 138"/>
+  <text x="146" y="154" text-anchor="middle">−2</text>
+  <path class="axis" d="M214 134 L214 138"/>
+  <text x="214" y="154" text-anchor="middle">−1</text>
+  <path class="axis" d="M282 134 L282 138"/>
+  <text x="270" y="154" text-anchor="middle">0</text>
+  <path class="axis" d="M350 134 L350 138"/>
+  <text x="350" y="154" text-anchor="middle">1</text>
+  <path class="axis" d="M418 134 L418 138"/>
+  <text x="418" y="154" text-anchor="middle">2</text>
+  <path class="axis" d="M486 134 L486 138"/>
+  <text x="486" y="154" text-anchor="middle">3</text>
+  <text x="270" y="103" text-anchor="end">1</text>
+  <text x="270" y="71" text-anchor="end">2</text>
+</svg>

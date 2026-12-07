@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="243" viewBox="0 0 612 243" role="img" aria-labelledby="title">
+<title id="title">A homothety maps a disc of radius r onto one of radius λr</title>
+<rect width="612" height="243" fill="white"/>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#21618a"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#a44036"/></marker><marker id="ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#25394b"/></marker></defs>
+<g font-family="Georgia, serif">
+<circle cx="135" cy="112" r="55" fill="#edf4f8" stroke="#21618a" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="69" y1="112" x2="202" y2="112" stroke="#758592" stroke-width="1"/>
+<line x1="135" y1="175" x2="135" y2="46" stroke="#758592" stroke-width="1"/>
+<line x1="135" y1="112" x2="190" y2="112" stroke="#25394b" stroke-width="1.5"/>
+<circle cx="135" cy="112" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<text x="125" y="130" font-size="15" fill="#25394b" text-anchor="middle" font-style="normal">O</text>
+<text x="168" y="105" font-size="18" fill="#25394b" text-anchor="middle" font-style="italic">r</text>
+<circle cx="108.6" cy="85.6" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="99.6" y="77.6" font-size="17" fill="#a44036" text-anchor="middle" font-style="normal">P</text>
+<text x="135" y="229" font-size="16" fill="#25394b" text-anchor="middle" font-style="normal">Open disc of radius r</text>
+<circle cx="462" cy="112" r="88" fill="#edf4f8" stroke="#21618a" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="363" y1="112" x2="562" y2="112" stroke="#758592" stroke-width="1"/>
+<line x1="462" y1="208" x2="462" y2="13" stroke="#758592" stroke-width="1"/>
+<line x1="462" y1="112" x2="550" y2="112" stroke="#25394b" stroke-width="1.5"/>
+<circle cx="462" cy="112" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<text x="452" y="130" font-size="15" fill="#25394b" text-anchor="middle" font-style="normal">O</text>
+<text x="514.8" y="105" font-size="18" fill="#25394b" text-anchor="middle" font-style="italic">λr</text>
+<circle cx="419.76" cy="69.76" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="410.76" y="61.76" font-size="17" fill="#a44036" text-anchor="middle" font-style="normal">λP</text>
+<text x="462" y="229" font-size="16" fill="#25394b" text-anchor="middle" font-style="normal">Open disc of radius λr</text>
+<line x1="228" y1="112" x2="339" y2="112" stroke="#25394b" stroke-width="1.7" marker-end="url(#ink)"/>
+<text x="281" y="98" font-size="19" fill="#25394b" text-anchor="middle" font-style="italic">H</text>
+<text x="292" y="103" font-size="12" fill="#25394b" text-anchor="middle" font-style="italic">λ</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="214" viewBox="0 0 584 214" role="img">
+  <title>The sign function</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M24 112 L562 112"/>
+  <path class="axis" d="M556 109 l6 3 -6 3"/>
+  <path class="axis" d="M270 191 L270 14"/>
+  <path class="axis" d="M267 20 l3 -6 3 6"/>
+  <text x="571" y="118" text-anchor="middle">x</text>
+  <text x="283" y="22" text-anchor="middle">y</text>
+  <path class="curve" d="M53 164 L270 164"/>
+  <path class="curve" d="M270 60 L523 60"/>
+  <circle class="open" cx="270" cy="164" r="4.4"/>
+  <circle class="open" cx="270" cy="60" r="4.4"/>
+  <circle class="closed" cx="270" cy="112" r="4.4"/>
+  <text x="254" y="63" text-anchor="end">1</text>
+  <text x="284" y="170" text-anchor="start">−1</text>
+  <text x="255" y="133" text-anchor="middle">0</text>
+</svg>

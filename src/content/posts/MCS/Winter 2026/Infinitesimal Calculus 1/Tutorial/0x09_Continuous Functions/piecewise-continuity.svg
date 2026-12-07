@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="214" viewBox="0 0 584 214" role="img">
+  <title>One-sided limits at x = 2</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M24 157 L562 157"/>
+  <path class="axis" d="M556 154 l6 3 -6 3"/>
+  <path class="axis" d="M215 191 L215 14"/>
+  <path class="axis" d="M212 20 l3 -6 3 6"/>
+  <text x="571" y="163" text-anchor="middle">x</text>
+  <text x="228" y="22" text-anchor="middle">y</text>
+  <path class="guide" d="M215 117 L315 117"/>
+  <path class="guide" d="M315 117 L315 157"/>
+  <path class="guide" d="M215 77 L315 77"/>
+  <path class="guide" d="M315 77 L315 157"/>
+  <path class="curve" d="M110 199 L315 117"/>
+  <path class="curve" d="M315 77 Q330 53 345 21.8"/>
+  <circle class="closed" cx="315" cy="117" r="4.4"/>
+  <circle class="open" cx="315" cy="77" r="4.4"/>
+  <text x="315" y="180" text-anchor="middle">2</text>
+  <text x="199" y="123" text-anchor="middle">2</text>
+  <text x="199" y="83" text-anchor="middle">4</text>
+  <text x="252" y="149" text-anchor="start">y = x</text>
+  <text x="359" y="47" text-anchor="start">y = x²</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="235" viewBox="0 0 584 235" role="img">
+  <title>An interior value below f(b)</title>
+  <style>
+    .axis,.guide,.curve,.pole,.leader{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.2}
+    .guide,.leader{stroke:#8997a5;stroke-width:1.1}
+    .guide,.pole{stroke-dasharray:5 5}
+    .curve,.closed,.open{stroke:#24658b;stroke-width:2.6}
+    .closed{fill:#24658b}.open{fill:white}
+    .pole{stroke:#aa573c;stroke-width:1.8}
+    text{font:17px Georgia,serif;fill:#24364a;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <path class="axis" d="M24 191 L562 191"/>
+  <path class="axis" d="M556 188 l6 3 -6 3"/>
+  <path class="axis" d="M104 212 L104 14"/>
+  <path class="axis" d="M101 20 l3 -6 3 6"/>
+  <text x="571" y="197" text-anchor="middle">x</text>
+  <text x="117" y="22" text-anchor="middle">y</text>
+  <path class="guide" d="M164 44 L164 191"/>
+  <text x="164" y="215" text-anchor="middle">a</text>
+  <path class="guide" d="M104 44 L164 44"/>
+  <text x="94" y="50" text-anchor="end">f(a)</text>
+  <path class="guide" d="M271 105 L271 191"/>
+  <text x="271" y="215" text-anchor="middle">c</text>
+  <path class="guide" d="M377 151 L377 191"/>
+  <text x="377" y="215" text-anchor="middle">t</text>
+  <path class="guide" d="M104 151 L377 151"/>
+  <text x="94" y="157" text-anchor="end">f(t)</text>
+  <path class="guide" d="M492 105 L492 191"/>
+  <text x="492" y="215" text-anchor="middle">b</text>
+  <path class="guide" d="M104 105 L492 105"/>
+  <text x="94" y="111" text-anchor="end">f(b)</text>
+  <path class="curve" d="M164 44 C208 44 239 80 271 105 S342 149 377 151"/>
+  <circle class="closed" cx="164" cy="44" r="4.4"/>
+  <circle class="closed" cx="271" cy="105" r="4.4"/>
+  <circle class="closed" cx="377" cy="151" r="4.4"/>
+  <circle class="closed" cx="492" cy="105" r="4.4"/>
+</svg>

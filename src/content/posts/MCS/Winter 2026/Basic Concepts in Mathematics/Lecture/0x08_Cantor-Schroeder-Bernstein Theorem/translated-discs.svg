@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="183" viewBox="0 0 536 183" role="img" aria-labelledby="title">
+<title id="title">Translation carries two corresponding radii to one another in equal discs</title>
+<rect width="536" height="183" fill="white"/>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#21618a"/></marker><marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#a44036"/></marker><marker id="ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#25394b"/></marker></defs>
+<g font-family="Georgia, serif">
+<circle cx="116" cy="95" r="67" fill="#edf4f8" stroke="#21618a" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="116" y1="95" x2="116" y2="28" stroke="#758592" stroke-width="1.3"/>
+<text x="128" y="58" font-size="16" fill="#25394b" text-anchor="middle" font-style="normal">1</text>
+<line x1="116" y1="95" x2="138" y2="131" stroke="#a44036" stroke-width="2"/>
+<circle cx="116" cy="95" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="138" cy="131" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="104" y="85" font-size="18" fill="#25394b" text-anchor="middle" font-style="normal">O</text>
+<circle cx="416" cy="95" r="67" fill="#edf4f8" stroke="#21618a" stroke-width="1.7" stroke-dasharray="5 4"/>
+<line x1="416" y1="95" x2="416" y2="28" stroke="#758592" stroke-width="1.3"/>
+<text x="428" y="58" font-size="16" fill="#25394b" text-anchor="middle" font-style="normal">1</text>
+<line x1="416" y1="95" x2="438" y2="131" stroke="#a44036" stroke-width="2"/>
+<circle cx="416" cy="95" r="4" fill="#25394b" stroke="#25394b" stroke-width="1.8"/>
+<circle cx="438" cy="131" r="4" fill="#a44036" stroke="#a44036" stroke-width="1.8"/>
+<text x="404" y="85" font-size="18" fill="#25394b" text-anchor="middle" font-style="normal">O′</text>
+<line x1="123" y1="95" x2="409" y2="95" stroke="#25394b" stroke-width="1.5" marker-end="url(#ink)"/>
+<text x="265" y="84" font-size="19" fill="#25394b" text-anchor="middle" font-style="italic">v</text>
+<line x1="145" y1="131" x2="431" y2="131" stroke="#25394b" stroke-width="1.5" marker-end="url(#ink)"/>
+<text x="136" y="152" font-size="16" fill="#a44036" text-anchor="middle" font-style="normal">w</text>
+<text x="451" y="152" font-size="16" fill="#a44036" text-anchor="middle" font-style="normal">w + v</text>
+</g>
+</svg>

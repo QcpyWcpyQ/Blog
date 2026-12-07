@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="201" viewBox="0 0 520 201" role="img" aria-labelledby="title">
+<title id="title">A diagonal numbering of the positive integer lattice and the sequence of positive integers</title>
+<rect width="520" height="201" fill="white"/>
+<g font-family="Georgia, serif">
+<text x="132" y="23" font-size="18" fill="#25394b" text-anchor="middle">Pairs (n, m)</text>
+<text x="390" y="23" font-size="18" fill="#25394b" text-anchor="middle">Natural numbers</text>
+<path d="M253 22 L253 172" stroke="#d9dfe3" stroke-width="1"/>
+<path d="M56 138 L211 138" stroke="#21618a" stroke-width="2"/>
+<text x="38" y="51" font-size="16" fill="#25394b" text-anchor="middle">m</text>
+<text x="218" y="156" font-size="16" fill="#25394b" text-anchor="middle">n</text>
+<circle cx="65" cy="138" r="2.7" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="75" y="132" font-size="13" fill="#21618a" text-anchor="middle">1</text>
+<circle cx="105" cy="138" r="2.7" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="115" y="132" font-size="13" fill="#21618a" text-anchor="middle">3</text>
+<circle cx="145" cy="138" r="2.7" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="155" y="132" font-size="13" fill="#21618a" text-anchor="middle">6</text>
+<circle cx="185" cy="138" r="2.7" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="195" y="132" font-size="13" fill="#21618a" text-anchor="middle">10</text>
+<circle cx="65" cy="110" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="75" y="104" font-size="13" fill="#25394b" text-anchor="middle">2</text>
+<circle cx="105" cy="110" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="115" y="104" font-size="13" fill="#25394b" text-anchor="middle">5</text>
+<circle cx="145" cy="110" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="155" y="104" font-size="13" fill="#25394b" text-anchor="middle">9</text>
+<circle cx="185" cy="110" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="195" y="104" font-size="13" fill="#25394b" text-anchor="middle">14</text>
+<circle cx="65" cy="82" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="75" y="76" font-size="13" fill="#25394b" text-anchor="middle">4</text>
+<circle cx="105" cy="82" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="115" y="76" font-size="13" fill="#25394b" text-anchor="middle">8</text>
+<circle cx="145" cy="82" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="155" y="76" font-size="13" fill="#25394b" text-anchor="middle">13</text>
+<circle cx="185" cy="82" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="195" y="76" font-size="13" fill="#25394b" text-anchor="middle">19</text>
+<circle cx="65" cy="54" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="75" y="48" font-size="13" fill="#25394b" text-anchor="middle">7</text>
+<circle cx="105" cy="54" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="115" y="48" font-size="13" fill="#25394b" text-anchor="middle">12</text>
+<circle cx="145" cy="54" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="155" y="48" font-size="13" fill="#25394b" text-anchor="middle">18</text>
+<circle cx="185" cy="54" r="2.7" stroke="#25394b" stroke-width="1.6" fill="#25394b"/>
+<text x="195" y="48" font-size="13" fill="#25394b" text-anchor="middle">25</text>
+<text x="66" y="159" font-size="14" fill="#25394b" text-anchor="middle">1</text>
+<text x="106" y="159" font-size="14" fill="#25394b" text-anchor="middle">2</text>
+<text x="146" y="159" font-size="14" fill="#25394b" text-anchor="middle">3</text>
+<text x="186" y="159" font-size="14" fill="#25394b" text-anchor="middle">4</text>
+<text x="39" y="143" font-size="14" fill="#25394b" text-anchor="middle">1</text>
+<text x="39" y="115" font-size="14" fill="#25394b" text-anchor="middle">2</text>
+<text x="39" y="87" font-size="14" fill="#25394b" text-anchor="middle">3</text>
+<text x="39" y="59" font-size="14" fill="#25394b" text-anchor="middle">4</text>
+<path d="M291 96 L488 96" stroke="#98a6af" stroke-width="1.6"/>
+<text x="496" y="100" font-size="15" fill="#25394b" text-anchor="middle">…</text>
+<circle cx="300" cy="96" r="3" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="300" y="120" font-size="15" fill="#25394b" text-anchor="middle">1</text>
+<circle cx="340" cy="96" r="3" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="340" y="120" font-size="15" fill="#25394b" text-anchor="middle">2</text>
+<circle cx="380" cy="96" r="3" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="380" y="120" font-size="15" fill="#25394b" text-anchor="middle">3</text>
+<circle cx="420" cy="96" r="3" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="420" y="120" font-size="15" fill="#25394b" text-anchor="middle">4</text>
+<circle cx="460" cy="96" r="3" stroke="#21618a" stroke-width="1.6" fill="#21618a"/>
+<text x="460" y="120" font-size="15" fill="#25394b" text-anchor="middle">5</text>
+<text x="133" y="188" font-size="16" fill="#21618a" text-anchor="middle">Bottom row: (n, 1)</text>
+<text x="396" y="188" font-size="16" fill="#25394b" text-anchor="middle">1, 2, 3, …</text>
+</g></svg>
