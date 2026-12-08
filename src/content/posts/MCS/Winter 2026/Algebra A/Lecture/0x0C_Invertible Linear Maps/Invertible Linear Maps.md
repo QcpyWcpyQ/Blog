@@ -41,7 +41,7 @@ image: ""
   An invertible map is called nonsingular. A noninvertible map is called singular.
 
 - **Lemma 1.3**
-  A map $T\in L(V,W)$ is injective if and only if it carries every linearly independent set to a linearly independent set.
+  A map $T\in \mathcal L(V,W)$ is injective if and only if it carries every linearly independent set to a linearly independent set.
 
   - **Proof 1.3.1**
     Suppose that $T$ is injective, and let $\{v_1,\ldots,v_k\}$ be a linearly independent set. If
@@ -67,7 +67,7 @@ image: ""
 ---
 
 - **Theorem 2**
-  Let $V$ and $W$ have dimension $n$. For $T\in L(V,W)$, the following statements are equivalent.
+  Let $V$ and $W$ have dimension $n$. For $T\in \mathcal L(V,W)$, the following statements are equivalent.
 
   1. $T$ is invertible.
   2. $T$ is injective.
@@ -128,7 +128,7 @@ image: ""
     $$
 
 - **Question 3.7**
-  Is the set of isomorphisms from $V$ to $W$ a subspace of $L(V,W)$?
+  Is the set of isomorphisms from $V$ to $W$ a subspace of $\mathcal L(V,W)$?
 
   In general, no. If $T$ is an isomorphism, so is $-T$, and their sum is the zero map.
   $$

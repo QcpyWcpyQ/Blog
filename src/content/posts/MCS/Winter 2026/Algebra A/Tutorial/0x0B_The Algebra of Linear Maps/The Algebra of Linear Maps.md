@@ -21,7 +21,7 @@ image: ""
   Let $T\colon V\to W$ be given by $T(a,b)=(a+b)+(a-b)x+2bx^2$.
 
   3. Express $T$ as a linear combination of the $E_{ij}$.
-  4. Find a basis and the dimension of $U=\{S\in L(V,W):S(v_1)=S(v_2)\}$.
+  4. Find a basis and the dimension of $U=\{S\in \mathcal L(V,W):S(v_1)=S(v_2)\}$.
 
   - **Solution 1.1**
     Write $s=(a+b)/2$ and $t=(a-b)/2$. Then $(a,b)=sv_1+tv_2$. The triples of outputs are $(E_{11},E_{21},E_{31})(a,b)=(s,sx,sx^2)$ and $(E_{12},E_{22},E_{32})(a,b)=(t,tx,tx^2)$. Evaluating a zero linear combination on $v_j$ gives a zero combination of the independent $w_i$ for each column $j$, so all six coefficients vanish.

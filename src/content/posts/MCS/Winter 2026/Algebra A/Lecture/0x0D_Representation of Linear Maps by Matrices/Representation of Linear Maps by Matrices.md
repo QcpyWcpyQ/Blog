@@ -35,7 +35,7 @@ image: ""
   $$
   [T(v)]_{\mathcal B'}=A[v]_{\mathcal B}\qquad\text{for every }v\in V.
   $$
-  Moreover, the assignment $T\mapsto A$ is a bijection from $L(V,W)$ to $M_{m\times n}(\mathbb F)$.
+  Moreover, the assignment $T\mapsto A$ is a bijection from $\mathcal L(V,W)$ to $M_{m\times n}(\mathbb F)$.
 
   - **Exercise 1.1.1**
     Prove that the assignment $T\mapsto A$ is a bijection.
@@ -55,13 +55,13 @@ image: ""
     and extend linearly. Consider the maps
     $$
     \begin{aligned}
-    \Psi&\colon L(V,W)\to M_{m\times n}(\mathbb F), & T&\mapsto A,\\
-    \varphi&\colon M_{m\times n}(\mathbb F)\to L(V,W), & A&\mapsto T_A.
+    \Psi&\colon \mathcal L(V,W)\to M_{m\times n}(\mathbb F), & T&\mapsto A,\\
+    \varphi&\colon M_{m\times n}(\mathbb F)\to \mathcal L(V,W), & A&\mapsto T_A.
     \end{aligned}
     $$
-    Show that $\varphi\circ\Psi=\operatorname{id}_{L(V,W)}$ and $\Psi\circ\varphi=\operatorname{id}_{M_{m\times n}(\mathbb F)}$.
+    Show that $\varphi\circ\Psi=\operatorname{id}_{\mathcal L(V,W)}$ and $\Psi\circ\varphi=\operatorname{id}_{M_{m\times n}(\mathbb F)}$.
 
-    **Proof.** Fix $T\in L(V,W)$ and let $A=\Psi(T)$. For each $j$, the entries of column $j$ of $A$ are the coordinates of $T(v_j)$, so
+    **Proof.** Fix $T\in \mathcal L(V,W)$ and let $A=\Psi(T)$. For each $j$, the entries of column $j$ of $A$ are the coordinates of $T(v_j)$, so
     $$
     (\varphi\circ\Psi)(T)(v_j)=T_A(v_j)=\sum_{i=1}^{m}a_{ij}w_i=T(v_j).
     $$
@@ -76,10 +76,10 @@ image: ""
     The zero matrix corresponds to the zero map $T\colon V\to W$, given by $T(v)=0_W$ for every $v\in V$. Indeed, each column of the zero matrix gives $[T(v_j)]_{\mathcal B'}=0$, so $T$ vanishes on every basis vector and hence on all of $V$.
 
 - **Theorem 1.3 (Theorem 4.17)**
-  The bijection $\Psi\colon L(V,W)\to M_{m\times n}(\mathbb F)$ in Theorem 1.1 is an isomorphism of vector spaces.
+  The bijection $\Psi\colon \mathcal L(V,W)\to M_{m\times n}(\mathbb F)$ in Theorem 1.1 is an isomorphism of vector spaces.
 
   - **Proof 1.3.1**
-    Since $\Psi$ is a bijection, it suffices to prove that it is linear. Let $T,S\in L(V,W)$, and let $A=\Psi(T)$ and $B=\Psi(S)$ be their matrices with respect to $\mathcal B$ and $\mathcal B'$. For each $\lambda\in\mathbb F$, we show that $\lambda A+B$ represents $\lambda T+S$.
+    Since $\Psi$ is a bijection, it suffices to prove that it is linear. Let $T,S\in \mathcal L(V,W)$, and let $A=\Psi(T)$ and $B=\Psi(S)$ be their matrices with respect to $\mathcal B$ and $\mathcal B'$. For each $\lambda\in\mathbb F$, we show that $\lambda A+B$ represents $\lambda T+S$.
 
     The $j$th column of the matrix representing $\lambda T+S$ is $[(\lambda T+S)(v_j)]_{\mathcal B'}$. Taking coordinates in $\mathcal B'$ is linear, so
     $$
@@ -143,11 +143,11 @@ image: ""
 - **Remark 1.5**
   We have just proved that if $\dim V=n$ and $\dim W=m$, then
   $$
-  L(V,W)\cong M_{m\times n}(\mathbb F).
+  \mathcal L(V,W)\cong M_{m\times n}(\mathbb F).
   $$
   The dimension formulas also imply that the two spaces are isomorphic, since
   $$
-  \dim L(V,W)=nm,\qquad \dim M_{m\times n}(\mathbb F)=nm.
+  \dim \mathcal L(V,W)=nm,\qquad \dim M_{m\times n}(\mathbb F)=nm.
   $$
 
 - **Example 1.6**

@@ -11,7 +11,7 @@ image: ""
 - **Exercise 1**
   For $a\in\{-1,0,1\}$ let $E_a\colon\mathbb R_2[x]\to\mathbb R$ be evaluation at $a$.
 
-  1. Prove $(E_{-1},E_0,E_1)$ is a basis of $L(\mathbb R_2[x],\mathbb R)$.
+  1. Prove $(E_{-1},E_0,E_1)$ is a basis of $\mathcal L(\mathbb R_2[x],\mathbb R)$.
   2. Express the map sending a polynomial to its coefficient of $x^2$ in this basis.
 
   - **Solution 1.1**

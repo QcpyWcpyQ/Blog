@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="151" viewBox="0 0 490 151" role="img" aria-labelledby="title desc">
+  <title id="title">The ith coordinate functional</title>
+  <desc id="desc">First take coordinates in the ordered basis B, then project onto component i. The curved arrow is the composite f sub i.</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 9 8" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="m0 0 9 4-9 4Z" fill="#23658b"/></marker>
+    <marker id="red" viewBox="0 0 9 8" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="m0 0 9 4-9 4Z" fill="#a44036"/></marker>
+  </defs>
+  <rect width="490" height="151" fill="white"/>
+  <g fill="none" stroke="#23658b" stroke-width="1.8" marker-end="url(#blue)">
+    <path d="M65 43H211"/><path d="M275 43H422"/>
+  </g>
+  <path d="M48 84 C118 137 363 137 436 84" fill="none" stroke="#a44036" stroke-width="1.8" marker-end="url(#red)"/>
+  <g font-family="Georgia,serif" fill="#22394b" text-anchor="middle">
+    <g font-size="24"><text x="43" y="51" font-style="italic">V</text><text x="243" y="51">𝔽<tspan font-size="15" dy="-11">n</tspan></text><text x="447" y="51">𝔽</text></g>
+    <g font-size="20" fill="#23658b"><text x="138" y="30">[ · ]<tspan dy="4" font-size="13">ℬ</tspan></text><text x="349" y="30">π<tspan dy="4" font-size="13" font-style="italic">i</tspan></text></g>
+    <g font-size="19" font-style="italic"><text x="43" y="78">v</text><text x="244" y="78">[v]<tspan dy="4" font-size="13">ℬ</tspan></text><text x="446" y="78">c<tspan dy="4" font-size="13">i</tspan></text><text x="244" y="145" fill="#a44036">f<tspan dy="3" font-size="13">i</tspan></text></g>
+  </g>
+</svg>

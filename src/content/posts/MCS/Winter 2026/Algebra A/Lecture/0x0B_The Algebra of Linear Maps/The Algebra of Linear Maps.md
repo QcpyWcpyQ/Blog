@@ -11,9 +11,9 @@ image: ""
 - **Definition 1**
   Let $V$ and $W$ be finite-dimensional vector spaces over $\mathbb F$, and let
   $$
-  L(V,W)=\{T\colon V\to W:T\text{ is linear}\}.
+  \mathcal L(V,W)=\{T\colon V\to W:T\text{ is linear}\}.
   $$
-  For $T,S\in L(V,W)$ and $\lambda\in\mathbb F$, addition and scalar multiplication are defined at each $v\in V$ by
+  For $T,S\in \mathcal L(V,W)$ and $\lambda\in\mathbb F$, addition and scalar multiplication are defined at each $v\in V$ by
   $$
   \begin{aligned}
   (T+S)(v)&=T(v)+S(v),\\
@@ -26,14 +26,14 @@ image: ""
 
 - **Observation 1.2**
   $$
-  L(V,W)\subseteq\mathcal F(V,W).
+  \mathcal L(V,W)\subseteq\mathcal F(V,W).
   $$
 
 - **Theorem 1.3**
-  With the addition and scalar multiplication defined above, $L(V,W)$ is an $\mathbb F$-vector space.
+  With the addition and scalar multiplication defined above, $\mathcal L(V,W)$ is an $\mathbb F$-vector space.
 
   - **Proof 1.3.1**
-    We show that $L(V,W)$ is a subspace of $\mathcal F(V,W)$. The zero map from $V$ to $W$ is linear, so it belongs to $L(V,W)$. It remains to check that $T+S$ is linear for all $T,S\in L(V,W)$ and that $\lambda T$ is linear for all $T\in L(V,W)$ and $\lambda\in\mathbb F$.
+    We show that $\mathcal L(V,W)$ is a subspace of $\mathcal F(V,W)$. The zero map from $V$ to $W$ is linear, so it belongs to $\mathcal L(V,W)$. It remains to check that $T+S$ is linear for all $T,S\in \mathcal L(V,W)$ and that $\lambda T$ is linear for all $T\in \mathcal L(V,W)$ and $\lambda\in\mathbb F$.
     $$
     \begin{aligned}
     (T+S)(\mu v_1+v_2)
@@ -55,7 +55,7 @@ image: ""
     $$
 
 - **Theorem 1.4**
-  If $\dim V=n$ and $\dim W=m$, then $\dim L(V,W)=n\cdot m$.
+  If $\dim V=n$ and $\dim W=m$, then $\dim \mathcal L(V,W)=n\cdot m$.
 
   - **Proof 1.4.1**
     Let $\{v_1,\ldots,v_n\}$ and $\mathcal B'=\{w_1,\ldots,w_m\}$ be bases of $V$ and $W$, respectively. For each $1\leqslant q\leqslant n$ and $1\leqslant p\leqslant m$, let $E_{p,q}$ be the linear map from $V$ to $W$ defined by
@@ -67,7 +67,7 @@ image: ""
     \end{cases}
     $$
 
-    We claim that $\{E_{p,q}\}_{p,q}$ is a basis of $L(V,W)$. Let $T\in L(V,W)$. Then
+    We claim that $\{E_{p,q}\}_{p,q}$ is a basis of $\mathcal L(V,W)$. Let $T\in \mathcal L(V,W)$. Then
     $$
     \begin{aligned}
     T=\sum_{p,q}a_{p,q}E_{p,q}
@@ -76,7 +76,7 @@ image: ""
     \end{aligned}
     $$
 
-    We first show that $\{E_{p,q}\}_{p,q}$ spans $L(V,W)$. For each $q$, define the coefficients $a_{p,q}$, $1\leqslant p\leqslant m$, by
+    We first show that $\{E_{p,q}\}_{p,q}$ spans $\mathcal L(V,W)$. For each $q$, define the coefficients $a_{p,q}$, $1\leqslant p\leqslant m$, by
     $$
     T(v_q)=\sum_{p=1}^m a_{p,q}w_p,
     \qquad
@@ -105,7 +105,7 @@ image: ""
      &=\sum_{p=1}^m\lambda_{p,j}w_p.
     \end{aligned}
     $$
-    The linear independence of $w_1,\ldots,w_m$ gives $\lambda_{p,j}=0$ for every $p$. Since $j$ was arbitrary, $\lambda_{p,j}=0$ for all $p,j$. Thus the $nm$ maps $E_{p,q}$ form a basis of $L(V,W)$, so $\dim L(V,W)=nm$.
+    The linear independence of $w_1,\ldots,w_m$ gives $\lambda_{p,j}=0$ for every $p$. Since $j$ was arbitrary, $\lambda_{p,j}=0$ for all $p,j$. Thus the $nm$ maps $E_{p,q}$ form a basis of $\mathcal L(V,W)$, so $\dim \mathcal L(V,W)=nm$.
 
 - **Proposition 1.5**
   The composition of linear maps is linear.
@@ -124,7 +124,7 @@ image: ""
     Hence $T\circ S$ is linear.
 
 - **Notation 1.6**
-  $\operatorname{End}(V)=L(V,V)$.
+  $\operatorname{End}(V)=\mathcal L(V,V)$.
 
 - **Observation 1.7**
   If $T,S\in\operatorname{End}(V)$, then both $T\circ S$ and $S\circ T$ belong to $\operatorname{End}(V)$. We write $TS=T\circ S$ and call $TS$ the product of $T$ and $S$.
