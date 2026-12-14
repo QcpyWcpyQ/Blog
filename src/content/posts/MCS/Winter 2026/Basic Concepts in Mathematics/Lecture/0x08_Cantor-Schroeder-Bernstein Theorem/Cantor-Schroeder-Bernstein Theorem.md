@@ -150,9 +150,9 @@ image: ""
     Suppose a map $f\colon\mathbb N\to(0,1)$ lists every point of the interval. Write its values using the decimal convention of Example 6 and pick out the diagonal digit $a_{nn}$ from row $n$.
     $$
     \begin{array}{c|ccccc}
-    f(1)=0. & \boxed{a_{11}} & a_{12} & a_{13} & a_{14} & \cdots\\
-    f(2)=0. & a_{21} & \boxed{a_{22}} & a_{23} & a_{24} & \cdots\\
-    f(3)=0. & a_{31} & a_{32} & \boxed{a_{33}} & a_{34} & \cdots\\
+    f(1)=0. & a_{11} & a_{12} & a_{13} & a_{14} & \cdots\\
+    f(2)=0. & a_{21} & a_{22} & a_{23} & a_{24} & \cdots\\
+    f(3)=0. & a_{31} & a_{32} & a_{33} & a_{34} & \cdots\\
     \vdots & \vdots & \vdots & \vdots & \ddots &
     \end{array}
     $$

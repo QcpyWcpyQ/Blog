@@ -8,7 +8,7 @@ draft: false
 image: ""
 ---
 
-The first four exercises on cube vertices, lattice paths and binary digits appear in [Week 7, Binary strings and lattice paths](../../../workshop/week-7/week-7/#binary-strings-and-lattice-paths). We keep the worksheet numbering and use $\mathbb N=\{0,1,2,\ldots\}$.
+The first four exercises on cube vertices, lattice paths and binary digits appear in Week 7, Binary strings and lattice paths. We keep the worksheet numbering and use $\mathbb N=\{0,1,2,\ldots\}$.
 
 - **Exercise 5**
   Let $E$ be a set of $n\ge1$ elements.

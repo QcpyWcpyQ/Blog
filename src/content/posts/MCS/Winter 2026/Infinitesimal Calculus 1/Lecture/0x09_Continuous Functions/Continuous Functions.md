@@ -257,7 +257,7 @@ image: ""
     $$
 
 - **Application 7.4 (Continuity at the junctions)**
-  Consider the piecewise function from [Week 6, Problem 3(b)](/posts/mcs/winter-2026/infinitesimal-calculus-1/homework/week-6/week-6/).
+  Consider the piecewise function from Homework, Week 6, Problem 3(b).
   $$
   f(x)=\begin{cases}
   \sin(3x)/x,&x<0,\\

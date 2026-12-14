@@ -8,7 +8,7 @@ draft: false
 image: ""
 ---
 
-Throughout, $\mathbb N=\{0,1,2,\ldots\}$. For Exercise 1(a), [Lecture 0x07, Example 4.4](../../../lecture/0x07_cardinality-and-countability/cardinality-and-countability/#example-44) numbers the integers starting at $1$, so $n\mapsto h^{-1}(n+1)$ gives the required bijection. [Example 5.2](../../../lecture/0x07_cardinality-and-countability/cardinality-and-countability/#example-52) proves the countability of $\mathbb Q$ for Exercise 2(a).
+Throughout, $\mathbb N=\{0,1,2,\ldots\}$. For Exercise 1(a), Lecture 0x07, Example 4.4 numbers the integers starting at $1$, so $n\mapsto h^{-1}(n+1)$ gives the required bijection. Example 5.2 proves the countability of $\mathbb Q$ for Exercise 2(a).
 
 - **Exercise 1 (Explicit bijections)**
   (b) Give a bijection $\mathbb N\to\mathbb N\times\{1,2,3\}$.

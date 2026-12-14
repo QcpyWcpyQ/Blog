@@ -8,9 +8,9 @@ draft: false
 image: ""
 ---
 
-We use $\mathbb N=\{0,1,2,\ldots\}$ and $2^A=\mathcal P(A)$. The problem numbers are those of the Lecture and Tutorial Handbook, Section 1.5. Exercises 1.73–1.74 are [Problems 2–3 of Explicit Bijections](../../../tutorial/0x07_explicit-bijections/explicit-bijections/#problem-2). Exercises 1.79–1.82 appear in [Workshop 7, Binary strings and lattice paths](../../../workshop/week-7/week-7/#binary-strings-and-lattice-paths).
+We use $\mathbb N=\{0,1,2,\ldots\}$ and $2^A=\mathcal P(A)$. The problem numbers are those of the Lecture and Tutorial Handbook, Section 1.5. Exercises 1.73–1.74 are Problems 2–3 of Explicit Bijections. Exercises 1.79–1.82 appear in Workshop 7, Binary strings and lattice paths.
 
-The proofs use [Cantor's theorem](../../../lecture/0x07_cardinality-and-countability/cardinality-and-countability/#theorem-1-cantors-theorem) to compare a set with its power set and [Cantor–Bernstein](../../../lecture/0x08_cantor-schroeder-bernstein-theorem/cantor-schroeder-bernstein-theorem/#theorem-1-cantorschröderbernstein) to turn two injections into a cardinality equality.
+The proofs use Cantor's theorem to compare a set with its power set and Cantor–Bernstein to turn two injections into a cardinality equality.
 
 - **Problem 1.70**
   Construct a bijection $(0,1)\to[0,1)$.
@@ -95,4 +95,4 @@ The proofs use [Cantor's theorem](../../../lecture/0x07_cardinality-and-countabi
   Let $A=\{0,1\}^{\mathbb N}$ and let $B$ consist of the sequences in $A$ which eventually vanish. Show that $A$ is uncountable and $B$ is countable.
 
   - **Solution 1.78.1**
-    Sending a sequence to the set of positions occupied by ones identifies $A$ with $2^{\mathbb N}$, uncountable by the diagonal argument. The same correspondence identifies $B$ with the finite subsets of $\mathbb N$, enumerated by the binary codes in [Workshop 8, Exercise 6](../../../workshop/week-8/week-8/#exercise-6).
+    Sending a sequence to the set of positions occupied by ones identifies $A$ with $2^{\mathbb N}$, uncountable by the diagonal argument. The same correspondence identifies $B$ with the finite subsets of $\mathbb N$, enumerated by the binary codes in Workshop 8, Exercise 6.

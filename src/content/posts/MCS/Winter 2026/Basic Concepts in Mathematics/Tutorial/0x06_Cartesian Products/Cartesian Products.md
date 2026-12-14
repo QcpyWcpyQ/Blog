@@ -85,7 +85,7 @@ image: ""
     The course notes connect this distinction to a claim of Lebesgue and to Suslin's 1916 discovery, which led to work by Suslin and Luzin on analytic sets.
 
 ## Products and graphs
-The Week 7 practice list uses $\Gamma_f=\{(x,f(x)):x\in A\}$ for the graph of $f\colon A\to B$. Exercises 0–2 are [Problem 1](#problem-1), [Problem 2](#problem-2) and [Problem 4](#problem-4) above. The product intersection in Exercise 5 is [Workshop 7, Exercise 3(a)](../../../workshop/week-7/week-7/#exercise-3).
+The Week 7 practice list uses $\Gamma_f=\{(x,f(x)):x\in A\}$ for the graph of $f\colon A\to B$. Exercises 0–2 are Problem 1, Problem 2 and Problem 4 above. The product intersection in Exercise 5 is Workshop 7, Exercise 3(a).
 
 - **Exercise 3**
   Let $A=\{1,2\}$ and $B=\{a,b,c\}$. List $A\times B$, $B\times A$ and $A\times\varnothing$.

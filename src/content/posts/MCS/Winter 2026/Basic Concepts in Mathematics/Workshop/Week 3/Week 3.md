@@ -103,4 +103,4 @@ image: ""
 
 ## In-class assignment
 
-The worksheet attached to the Week 3 in-class assignment is the eight-problem Week 2 homework sheet. Its questions and worked solutions are collected in [Homework, Week 2](../../../homework/week-2/week-2/).
+The worksheet attached to the Week 3 in-class assignment is the eight-problem Week 2 homework sheet. Its questions and worked solutions are collected in Homework, Week 2.

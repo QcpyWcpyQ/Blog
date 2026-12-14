@@ -16,7 +16,7 @@ The Week 8–9 practice list and Handbook Exercises 1.94–1.121 give the same p
   A countable union of countable sets is countable.
 
   - **Proof**
-    For each $A_n$ choose an injection $j_n\colon A_n\to\mathbb N$. Given $x$ in the union, let $n$ be the least index with $x\in A_n$. The pair $(n,j_n(x))$ determines $x$ uniquely, even if the sets overlap. Now apply the [diagonal enumeration of $\mathbb N^2$](../../../tutorial/0x07_explicit-bijections/explicit-bijections/#problem-1).
+    For each $A_n$ choose an injection $j_n\colon A_n\to\mathbb N$. Given $x$ in the union, let $n$ be the least index with $x\in A_n$. The pair $(n,j_n(x))$ determines $x$ uniquely, even if the sets overlap. Now apply the diagonal enumeration of $\mathbb N^2$.
 
 ---
 
@@ -73,7 +73,7 @@ The Week 8–9 practice list and Handbook Exercises 1.94–1.121 give the same p
 ---
 
 - **Problem 7**
-  For the radial shift from the closed to the open unit disc, see [Lecture 0x08, Example 4](../../../lecture/0x08_cantor-schroeder-bernstein-theorem/cantor-schroeder-bernstein-theorem/#example-4-open-and-closed-unit-discs). Its construction and inverse explain which circles move and why the origin stays fixed.
+  For the radial shift from the closed to the open unit disc, see Lecture 0x08, Example 4. Its construction and inverse explain which circles move and why the origin stays fixed.
 
 ---
 
@@ -237,7 +237,7 @@ The Week 8–9 practice list and Handbook Exercises 1.94–1.121 give the same p
   Given $|A|\le|B|$ and $|C|\le|D|$, compare the products and deduce that $\mathbb Z^2$ is countably infinite.
 
   - **Solution 24.1**
-    For injections $f,g$ use $(a,c)\mapsto(f(a),g(c))$, as in [Products and graphs, Exercise 17](../../../tutorial/0x06_cartesian-products/cartesian-products/#exercise-17). For bijections its inverse acts by $f^{-1},g^{-1}$ in the respective coordinates. Thus $\mathbb Z^2\sim\mathbb N^2\sim\mathbb N$.
+    For injections $f,g$ use $(a,c)\mapsto(f(a),g(c))$, as in Products and graphs, Exercise 17. For bijections its inverse acts by $f^{-1},g^{-1}$ in the respective coordinates. Thus $\mathbb Z^2\sim\mathbb N^2\sim\mathbb N$.
 
 ## Power sets
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="178" viewBox="0 0 680 178" role="img" aria-labelledby="title desc">
+  <title id="title">Computing the Thue–Morse bit at index 13</title>
+  <desc id="desc">The next binary digit is appended to the index. A one flips the current bit. A zero keeps it unchanged.</desc>
+  <rect width="680" height="178" fill="white"/>
+  <defs>
+    <marker id="arrow0" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#21618a"/></marker>
+    <marker id="arrow1" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a44036"/></marker>
+  </defs>
+  <g font-family="Georgia, serif" font-size="21" fill="#25394b" text-anchor="middle">
+    <text x="29" y="60" font-style="italic">n</text>
+    <text x="27" y="130" font-style="italic">t<tspan dy="5" font-size="15">n</tspan></text>
+    <g transform="translate(86 0)">
+      <rect x="-23" y="33" width="46" height="112" rx="13" fill="#f1f5f8"/>
+      <text y="61">0</text>
+      <path d="M-12 89 H12" stroke="#a7b7c3" stroke-width="1.2"/>
+      <text y="131" font-weight="bold">0</text>
+    </g>
+    <g transform="translate(222 0)">
+      <rect x="-23" y="33" width="46" height="112" rx="13" fill="#f1f5f8"/>
+      <text y="61">1</text>
+      <path d="M-12 89 H12" stroke="#a7b7c3" stroke-width="1.2"/>
+      <text y="131" font-weight="bold">1</text>
+    </g>
+    <g transform="translate(358 0)">
+      <rect x="-23" y="33" width="46" height="112" rx="13" fill="#f1f5f8"/>
+      <text y="61">3</text>
+      <path d="M-12 89 H12" stroke="#a7b7c3" stroke-width="1.2"/>
+      <text y="131" font-weight="bold">0</text>
+    </g>
+    <g transform="translate(494 0)">
+      <rect x="-23" y="33" width="46" height="112" rx="13" fill="#f1f5f8"/>
+      <text y="61">6</text>
+      <path d="M-12 89 H12" stroke="#a7b7c3" stroke-width="1.2"/>
+      <text y="131" font-weight="bold">0</text>
+    </g>
+    <g transform="translate(630 0)">
+      <rect x="-23" y="33" width="46" height="112" rx="13" fill="#e2f0f8"/>
+      <text y="61">13</text>
+      <path d="M-12 89 H12" stroke="#a7b7c3" stroke-width="1.2"/>
+      <text y="131" font-weight="bold">1</text>
+    </g>
+    <g transform="translate(154 0)" fill="#a44036" font-size="18">
+      <text y="33">read 1</text>
+      <path d="M-38 54 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <path d="M-38 124 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <text y="153">flip</text>
+    </g>
+    <g transform="translate(290 0)" fill="#a44036" font-size="18">
+      <text y="33">read 1</text>
+      <path d="M-38 54 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <path d="M-38 124 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <text y="153">flip</text>
+    </g>
+    <g transform="translate(426 0)" fill="#21618a" font-size="18">
+      <text y="33">read 0</text>
+      <path d="M-38 54 H38" stroke="#21618a" stroke-width="1.7" marker-end="url(#arrow0)"/>
+      <path d="M-38 124 H38" stroke="#21618a" stroke-width="1.7" marker-end="url(#arrow0)"/>
+      <text y="153">keep</text>
+    </g>
+    <g transform="translate(562 0)" fill="#a44036" font-size="18">
+      <text y="33">read 1</text>
+      <path d="M-38 54 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <path d="M-38 124 H38" stroke="#a44036" stroke-width="1.7" marker-end="url(#arrow1)"/>
+      <text y="153">flip</text>
+    </g>
+  </g>
+</svg>
