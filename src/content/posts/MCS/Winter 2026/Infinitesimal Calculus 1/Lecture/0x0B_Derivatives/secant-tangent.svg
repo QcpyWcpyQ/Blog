@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="658" height="321" viewBox="0 0 658 321" role="img" aria-labelledby="title desc">
+  <title id="title">The slopes of the secant and tangent</title>
+  <desc id="desc">The blue graph passes through P and Q. The red secant runs through both points. The dashed tangent at P has slope f′(x₀).</desc>
+  <rect width="658" height="321" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path class="axis" d="M30 270H621 M45 280V20"/>
+    <path class="guide" d="M45 208H215V270 M45 68H415V270 M215 208H415"/>
+    <path d="M45 232.65Q247.5 254.925 450 31.1625" class="curve"/>
+    <path d="M135 264L475 26" class="accent"/>
+    <path d="M75 264L560 70" fill="none" stroke="#147565" stroke-width="2.2" stroke-dasharray="7 5"/>
+    <path d="M215 208H415V68" fill="none" stroke="#8597ac" stroke-width="1.5"/>
+    <path d="M403 208V196H415" class="axis"/>
+    <circle cx="215" cy="208" r="4.2" fill="#242834"/><circle cx="415" cy="68" r="4.2" fill="#242834"/>
+    <text x="199" y="193" class="label">P</text><text x="400" y="57" class="label">Q</text>
+    <text x="627" y="276" class="label">x</text><text x="23" y="28" class="label">y</text>
+    <text x="215" y="295" text-anchor="middle" class="label">x₀</text>
+    <text x="415" y="295" text-anchor="middle" class="label">x₀ + h</text>
+    <text x="315" y="227" text-anchor="middle" class="label">h</text>
+    <text x="88" y="195" class="blue label">y = f(x)</text>
+    <text x="482" y="32" class="red">secant</text><text x="568" y="74" style="fill:#147565">tangent</text>
+    <text x="426" y="158" class="label small">f(x₀ + h) − f(x₀)</text>
+  </g>
+</svg>

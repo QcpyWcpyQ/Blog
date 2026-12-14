@@ -256,6 +256,25 @@ image: ""
     X=\mathbb R\setminus\{-3,0\}.
     $$
 
+- **Application 7.4 (Continuity at the junctions)**
+  Consider the piecewise function from [Week 6, Problem 3(b)](/posts/mcs/winter-2026/infinitesimal-calculus-1/homework/week-6/week-6/).
+  $$
+  f(x)=\begin{cases}
+  \sin(3x)/x,&x<0,\\
+  x^2+3,&0\leqslant x<2,\\
+  x+5,&x\geqslant2.
+  \end{cases}
+  $$
+  Each branch is continuous on its own interval. At a junction, the two one-sided limits must agree with the value assigned there.
+  $$
+  \begin{array}{c|ccc}
+  x_0 & \lim_{x\to x_0^-}f(x) & f(x_0) & \lim_{x\to x_0^+}f(x)\\ \hline
+  0 & 3\displaystyle\lim_{u\to0^-}\frac{\sin u}{u}=3 & 3 & 0^2+3=3\\[4pt]
+  2 & 2^2+3=7 & 7 & 2+5=7
+  \end{array}
+  $$
+  Thus $f$ is continuous on all of $\mathbb R$. Changing only $f(2)$ to $6$ would leave the limit at $2$ equal to $7$ and break continuity there.
+
 ---
 
 - **Question 8 (Continuity of the inverse function)**
@@ -338,3 +357,117 @@ image: ""
     By Bolzano's theorem, some $c\in(0,2)$ satisfies $f(c)=0$. Hence $c>0$ and $c^5=0.7$.
 
   ![Endpoint sign changes for continuous functions on an interval, the reciprocal on a punctured interval, and the positive zero of x to the fifth power minus 0.7.](./bolzano-examples.svg)
+
+- **Corollary 9.4 (Intermediate value theorem)**
+  Let $f\colon[a,b]\to\mathbb R$ be continuous. Put $c=f(a)$ and $d=f(b)$. For every $y_0$ between $c$ and $d$, including the endpoints, there is an $x_0\in[a,b]$ such that $f(x_0)=y_0$.
+
+  - **Proof 9.4.1**
+    If $y_0=c$ take $x_0=a$, and if $y_0=d$ take $x_0=b$. This also settles the case $c=d$. Suppose now that $d<y_0<c$. The continuous function $g(x)=f(x)-y_0$ satisfies
+    $$
+    g(a)=c-y_0>0,\qquad g(b)=d-y_0<0.
+    $$
+    By Bolzano's theorem there exists $x_0\in(a,b)$ with $g(x_0)=0$, so $f(x_0)=y_0$. If $c<y_0<d$, the signs are reversed and the same argument applies.
+
+  ![The intersections of the graph with the level y₀ are exactly the zeros of the translated function f − y₀.](./intermediate-value.svg)
+
+---
+
+- **Proposition 10 (Continuous injections on an interval)**
+  If $f\colon[a,b]\to\mathbb R$ is continuous and injective, then $f$ is strictly monotone. More precisely, $f$ is strictly increasing if $f(a)<f(b)$ and strictly decreasing if $f(a)>f(b)$.
+
+  - **Proof 10.1**
+    Assume $a<b$. Injectivity rules out $f(a)=f(b)$. Suppose $f(a)>f(b)$, and fix $a\leqslant\alpha<\beta\leqslant b$. To compare $f(\alpha)$ and $f(\beta)$, move the two endpoints continuously to $\alpha$ and $\beta$. For $0\leqslant t\leqslant1$, put
+    $$
+    \ell_1(t)=(1-t)a+t\alpha,\qquad
+    \ell_2(t)=(1-t)b+t\beta.
+    $$
+    Both points stay in $[a,b]$, and they remain distinct because
+    $$
+    \ell_2(t)-\ell_1(t)=(1-t)(b-a)+t(\beta-\alpha)>0.
+    $$
+    Consequently $g(t)=f(\ell_1(t))-f(\ell_2(t))$ is continuous on $[0,1]$ and never zero. Since $g(0)=f(a)-f(b)>0$, Bolzano's theorem forces $g(1)>0$. Thus $f(\alpha)>f(\beta)$.
+
+    If $f(a)<f(b)$, apply the decreasing case to $-f$. We get $-f(\alpha)>-f(\beta)$, hence $f(\alpha)<f(\beta)$.
+
+- **Theorem 10.2 (Continuity of the inverse)**
+  Let $f\colon[a,b]\to[c,d]$ be a continuous bijection, where $a<b$ and $c<d$. Then $f^{-1}\colon[c,d]\to[a,b]$ is continuous. The two functions are strictly monotone in the same direction.
+  $$
+  \begin{array}{c|cc|c}
+  f & f(a)&f(b)&f^{-1}\\ \hline
+  \text{strictly increasing}&c&d&\text{strictly increasing}\\
+  \text{strictly decreasing}&d&c&\text{strictly decreasing}
+  \end{array}
+  $$
+
+  - **Proof 10.2.1**
+    Write $g=f^{-1}$. By Proposition 10, $f$ is strictly monotone. Suppose first that it is increasing. Its least and greatest values are $f(a)$ and $f(b)$, so surjectivity gives $f(a)=c$ and $f(b)=d$. If $y_1<y_2$ and $g(y_1)\geqslant g(y_2)$, applying $f$ gives $y_1\geqslant y_2$, a contradiction. Thus $g$ is strictly increasing.
+
+    Fix $y_0\in[c,d]$ and set $x_0=g(y_0)$. For an interior point $x_0$ and $\varepsilon>0$, we may decrease $\varepsilon$ so that $x_0-\varepsilon$ and $x_0+\varepsilon$ both lie in $[a,b]$. Set
+    $$
+    y_1=f(x_0-\varepsilon)<y_0<f(x_0+\varepsilon)=y_2,\qquad
+    \delta=\tfrac12\min\{y_0-y_1,y_2-y_0\}.
+    $$
+    For $y\in[c,d]$, the condition $|y-y_0|<\delta$ gives $y_1<y<y_2$. Applying $g$ gives
+    $$
+    x_0-\varepsilon<g(y)<x_0+\varepsilon,
+    \qquad |g(y)-g(y_0)|<\varepsilon.
+    $$
+
+    ![The levels f(x₀ − ε) and f(x₀ + ε) bound a band around y₀. Its inverse image lies between x₀ − ε and x₀ + ε.](./inverse-band.svg)
+
+    At $y_0=c$, take $0<\eta<\min\{\varepsilon,b-a\}$ and $\delta=f(a+\eta)-c>0$. Then $c\leqslant y<c+\delta$ implies $a\leqslant g(y)<a+\eta$. At $y_0=d$, take $\delta=d-f(b-\eta)>0$. Now $d-\delta<y\leqslant d$ implies $b-\eta<g(y)\leqslant b$. These are the required one-sided estimates.
+
+    If $f$ is decreasing, then $f(a)=d$ and $f(b)=c$. The increasing bijection $h=-f$ maps $[a,b]$ onto $[-d,-c]$. Its inverse is continuous and increasing by the first case. Hence $g(y)=h^{-1}(-y)$ is continuous and decreasing.
+
+- **Remark 10.3**
+  In Question 8, the domain $[0,1)\cup[2,3]$ has a gap. The two moving points in Proof 10.1 could pass through that gap, where $f$ is undefined. The interval hypothesis is what lets us apply Bolzano's theorem throughout the motion.
+
+---
+
+- **Theorem 11 (Boundedness on a closed interval)**
+  If $f\colon[a,b]\to\mathbb R$ is continuous, then there is an $M>0$ such that $|f(x)|\leqslant M$ for every $x\in[a,b]$.
+
+  - **Proof 11.1**
+    Consider the right endpoints up to which we already have a bound.
+    $$
+    A=\{\beta\in[a,b]\mid f\text{ is bounded on }[a,\beta]\}.
+    $$
+    Since $a\in A$ and $b$ is an upper bound, $c=\sup A$ exists and $a\leqslant c\leqslant b$. Our goal is to prove $b\in A$.
+
+    1. **Show that $c=b$.** Suppose $c<b$. By continuity at $c$ with tolerance $1$, choose $0<\delta<b-c$ such that for $x\in[a,b]$,
+       $$
+       |x-c|<\delta\implies |f(x)-f(c)|<1
+       \implies |f(x)|<|f(c)|+1.
+       $$
+       Since $c-\delta<c=\sup A$, choose $\beta\in A$ with $c-\delta<\beta\leqslant c$. There is a bound $M_\beta$ on $[a,\beta]$. On $[\beta,c+\delta/2]$ the local estimate applies. Thus $\max\{M_\beta,|f(c)|+1\}$ bounds $|f|$ on $[a,c+\delta/2]$. This puts $c+\delta/2$ in $A$, contradicting the definition of $c$.
+
+    2. **Show that $b\in A$.** Knowing $\sup A=b$ still leaves the endpoint to check. By continuity at $b$, choose $\delta>0$ with $|f(x)|<|f(b)|+1$ on $(b-\delta,b]\cap[a,b]$. Choose $\beta\in A$ with $b-\delta<\beta\leqslant b$. Combining the bound on $[a,\beta]$ with the local bound on $[\beta,b]$ proves $b\in A$.
+
+    ![Two overlapping intervals first extend boundedness past a proposed supremum c, then cover the endpoint b.](./bounded-intervals.svg)
+
+---
+
+- **Theorem 12 (Extreme value theorem)**
+  Let $f\colon[a,b]\to\mathbb R$ be continuous. There are points $x_1,x_2\in[a,b]$ such that
+  $$
+  f(x_2)\leqslant f(x)\leqslant f(x_1)\qquad\text{for every }x\in[a,b].
+  $$
+  Thus $f$ attains both its maximum and its minimum.
+
+  - **Proof 12.1**
+    The image $E=f([a,b])$ is nonempty and bounded by Theorem 11. Let $S=\sup E$ and $I=\inf E$. Suppose $f(x)<S$ for every $x\in[a,b]$. Then
+    $$
+    g(x)=\frac1{S-f(x)}
+    $$
+    is continuous on $[a,b]$ and hence bounded by Theorem 11. But for each positive integer $N$, the definition of $S$ gives an $x_N\in[a,b]$ with
+    $$
+    S-\frac1N<f(x_N)<S.
+    $$
+    It follows that $0<S-f(x_N)<1/N$ and $g(x_N)>N$, contradicting boundedness. Thus $f(x_1)=S$ for some $x_1$. Applying this argument to $-f$ gives $-f(x_2)=\sup(-E)=-I$, so $f(x_2)=I$.
+
+- **Corollary 12.2**
+  The image of $[a,b]$ under a continuous real-valued function is the closed interval $[I,S]$. Indeed, Theorem 12 supplies points attaining the endpoints, and Corollary 9.4 applied between those points supplies every intermediate value.
+
+- **Example 12.3 (Why the hypotheses matter)**
+  1. On $(0,1)$ the continuous function $f(x)=1/x$ is unbounded as $x\to0^+$. Even the bounded function $f(x)=x$ on $(0,1)$ attains neither its infimum nor its supremum.
+  2. On $[-1,1]$, set $f(0)=0$ and $f(x)=1/x$ for $x\ne0$. This function is defined on the entire closed interval but is discontinuous at $0$. It is unbounded in both directions.

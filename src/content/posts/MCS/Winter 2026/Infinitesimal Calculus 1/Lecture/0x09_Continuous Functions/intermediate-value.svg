@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="288" viewBox="0 0 750 288" role="img" aria-labelledby="title desc">
+  <title id="title">An intermediate value as a zero</title>
+  <desc id="desc">On the left f crosses the level y₀ three times. The translated graph on the right has a zero at each of the same abscissas.</desc>
+  <rect width="750" height="288" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+      <g id="plot">
+        <path class="curve" d="M44 54C88 54 91 121 119 132S173 187 207 132S246 87 276 132S300 196 326 199"/>
+        <g class="blue"><circle cx="44" cy="54" r="3.5"/><circle cx="326" cy="199" r="3.5"/></g>
+        <g class="red"><circle cx="119" cy="132" r="4"/><circle cx="207" cy="132" r="4"/><circle cx="276" cy="132" r="4"/></g>
+      </g>
+    </defs>
+    <g transform="translate(12 4)">
+      <text x="188" y="23" text-anchor="middle" class="label blue">y = f(x)</text>
+      <path class="axis" d="M25 233H347 M25 233V36"/>
+      <path class="guide" d="M25 54H44V233 M207 132V233 M25 199H326V233"/>
+      <path class="accent" d="M25 132H340" style="stroke-width:1.6"/>
+      <use href="#plot"/>
+      <g text-anchor="end"><text x="18" y="59" class="label">c</text><text x="18" y="204" class="label">d</text><text x="18" y="137" class="red label">y₀</text></g>
+      <g text-anchor="middle"><text x="44" y="256" class="label">a</text><text x="207" y="256" class="red label">x₀</text><text x="326" y="256" class="label">b</text></g>
+    </g>
+    <path d="M375 31V257" stroke="#d6dce6"/>
+    <g transform="translate(389 4)">
+      <text x="188" y="23" text-anchor="middle" class="label blue">y = f(x) − y₀</text>
+      <path class="axis" d="M25 132H347 M25 233V36"/>
+      <path class="guide" d="M44 54V132 M326 199V132 M207 132V233"/>
+      <use href="#plot"/>
+      <g text-anchor="middle">
+        <text x="11" y="138">0</text>
+        <text x="44" y="154" class="label">a</text><text x="207" y="256" class="red label">x₀</text><text x="326" y="121" class="label">b</text>
+      </g>
+    </g>
+  </g>
+</svg>

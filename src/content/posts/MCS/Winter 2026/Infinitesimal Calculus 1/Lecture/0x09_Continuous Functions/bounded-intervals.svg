@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="266" viewBox="0 0 724 266" role="img" aria-labelledby="title desc">
+  <title id="title">Patching two bounds</title>
+  <desc id="desc">In the first diagram β lies between c − δ and c, so the new bound extends past c. In the second β lies between b − δ and b, so the two estimates cover the whole interval.</desc>
+  <rect width="724" height="266" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g text-anchor="middle">
+      <text x="362" y="25">Extending the bound past <tspan font-style="italic">c</tspan></text>
+      <path class="axis" d="M50 80H674 M50 75V85 M674 75V85 M262 75V85 M354 75V85 M418 75V85 M496 75V85 M574 75V85"/>
+      <path class="guide" d="M50 80V48 M354 80V48 M262 80V64 M574 80V64 M496 80V64"/>
+      <path class="curve" d="M50 48H354" style="stroke-width:5"/>
+      <path class="accent" d="M262 64H574" style="stroke-width:4"/>
+      <g stroke="#ac4835" stroke-width="2" fill="white"><circle cx="262" cy="64" r="4"/><circle cx="574" cy="64" r="4"/></g>
+      <circle cx="496" cy="64" r="4.5" class="red"/>
+      <text x="50" y="105" class="label">a</text><text x="262" y="105" class="label">c − δ</text><text x="354" y="105" class="blue label">β</text><text x="418" y="105" class="label">c</text><text x="496" y="105" class="red label">c + δ/2</text><text x="574" y="105" class="label">c + δ</text><text x="674" y="105" class="label">b</text>
+      <path d="M50 128H674" stroke="#d6dce6"/>
+      <text x="362" y="159">Including the endpoint <tspan font-style="italic">b</tspan></text>
+      <path class="axis" d="M50 214H674 M50 209V219 M674 209V219 M414 209V219 M516 209V219"/>
+      <path class="guide" d="M50 214V182 M516 214V182 M414 214V198 M674 214V198"/>
+      <path class="curve" d="M50 182H516" style="stroke-width:5"/>
+      <path class="accent" d="M414 198H674" style="stroke-width:4"/>
+      <circle cx="414" cy="198" r="4" stroke="#ac4835" stroke-width="2" fill="white"/>
+      <circle cx="674" cy="198" r="4.5" class="red"/>
+      <text x="50" y="239" class="label">a</text><text x="414" y="239" class="label">b − δ</text><text x="516" y="239" class="blue label">β</text><text x="674" y="239" class="red label">b</text>
+    </g>
+  </g>
+</svg>

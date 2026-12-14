@@ -130,3 +130,55 @@ image: ""
     $$
     p=p(-1)p_1+p(0)p_2+p(1)p_3.
     $$
+
+---
+
+- **Definition 3 (Annihilator)**
+  Let $S$ be a subset of an $\mathbb F$-vector space $V$. The **annihilator** of $S$ is the set of all linear functionals on $V$ that vanish on every element of $S$.
+  $$
+  S^\circ=\{f\in V^*\mid f(s)=0\text{ for every }s\in S\}.
+  $$
+  In particular, $\{0\}^\circ=V^*$ and $V^\circ=\{0\}$.
+
+- **Remark 3.1**
+  The zero functional belongs to $S^\circ$. If $f,g\in S^\circ$ and $\lambda\in\mathbb F$, then for every $s\in S$,
+  $$
+  (\lambda f+g)(s)=\lambda f(s)+g(s)=0.
+  $$
+  Thus $S^\circ$ is a subspace of $V^*$. A linear functional that vanishes on $S$ also vanishes on every linear combination of elements of $S$. Hence $S^\circ=(\operatorname{span} S)^\circ$.
+
+- **Theorem 3.2 (Dimension of the Annihilator)**
+  Let $W$ be a subspace of a finite-dimensional vector space $V$. Then
+  $$
+  \dim W+\dim W^\circ=\dim V.
+  $$
+
+  - **Proof 3.2.1**
+    Extend a basis $(w_1,\ldots,w_k)$ of $W$ to a basis $\mathcal B=(w_1,\ldots,w_k,w_{k+1},\ldots,w_n)$ of $V$. Let $\mathcal B^*=(f_1,\ldots,f_n)$ be its dual basis. We claim that $(f_{k+1},\ldots,f_n)$ is a basis of $W^\circ$.
+
+    Each $f_j$ with $j>k$ vanishes on $w_1,\ldots,w_k$, so it vanishes on $W$. These functionals are linearly independent as part of a basis. Conversely, write $g\in W^\circ$ as $g=\sum_{i=1}^n\lambda_i f_i$. Evaluation on the first $k$ basis vectors gives
+    $$
+    \lambda_j=g(w_j)=0\qquad(1\leqslant j\leqslant k).
+    $$
+    Therefore $g=\sum_{i=k+1}^n\lambda_i f_i$. The claimed basis has $n-k$ elements, which proves the formula.
+
+- **Example 3.3**
+  In $V=\mathbb C^4$, find the annihilator of
+  $$
+  W=\operatorname{span}\{(1,1,1,0),(1,1,0,1),(1,0,-1,0)\}.
+  $$
+
+  - **Solution 3.3.1**
+    Let $(f_1,f_2,f_3,f_4)$ be the dual basis of the standard basis. Thus $f_1(a,b,c,d)=a$, and the other three functionals select $b,c,d$, respectively. Write $g=\sum_{i=1}^4\lambda_i f_i$. By Remark 3.1 it suffices to test $g$ on the three generators.
+    $$
+    \begin{aligned}
+    g(1,1,1,0)&=\lambda_1+\lambda_2+\lambda_3=0,\\
+    g(1,1,0,1)&=\lambda_1+\lambda_2+\lambda_4=0,\\
+    g(1,0,-1,0)&=\lambda_1-\lambda_3=0.
+    \end{aligned}
+    $$
+    The first two equations give $\lambda_3=\lambda_4$, and the last gives $\lambda_3=\lambda_1$. It follows that $\lambda_2=-2\lambda_1$. Hence
+    $$
+    W^\circ=\operatorname{span}\{f_1-2f_2+f_3+f_4\}.
+    $$
+    In other words, every functional in $W^\circ$ is a scalar multiple of $(a,b,c,d)\mapsto a-2b+c+d$.

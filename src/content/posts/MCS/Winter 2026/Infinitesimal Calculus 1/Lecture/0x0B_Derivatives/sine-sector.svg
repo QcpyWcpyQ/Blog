@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="326" viewBox="0 0 650 326" role="img" aria-labelledby="title desc">
+  <title id="title">A sector between two triangles</title>
+  <desc id="desc">O is the centre. P lies on the unit circle, and the ray OP meets the tangent at A at the point B. The angle AOP is h radians.</desc>
+  <rect width="650" height="326" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M78 261H278V111Z" fill="#fce3d9"/>
+    <path d="M78 261H278A200 200 0 0 0 238 141Z" fill="#bed5ef"/>
+    <path d="M78 261H278L238 141Z" fill="#e8f3ec"/>
+    <path class="axis" d="M47 261H327 M78 286V37"/>
+    <path class="guide" d="M238 141V261 M78 141H238"/>
+    <path d="M78 261L278 111V261H78 M278 261L238 141" fill="none" stroke="#384959" stroke-width="1.7"/>
+    <path class="curve" d="M78 61A200 200 0 0 1 278 261" style="stroke-width:1.7"/>
+    <path d="M238 141A200 200 0 0 1 278 261" class="curve" style="stroke-width:3.6"/>
+    <path d="M278 111V261" class="accent"/>
+    <path d="M122 261A44 44 0 0 0 113.2 234.6 M266 261V249H278" class="axis"/>
+    <g fill="#242834"><circle cx="78" cy="261" r="3.5"/><circle cx="238" cy="141" r="3.5"/><circle cx="278" cy="261" r="3.5"/><circle cx="278" cy="111" r="3.5"/></g>
+    <text x="60" y="282" class="label">O</text><text x="269" y="286" class="label">A</text>
+    <text x="286" y="109" class="label">B</text><text x="201" y="135" class="label">P</text>
+    <text x="134" y="248" class="label">h</text><text x="171" y="283">1</text>
+    <text x="289" y="193" class="red label">tan h</text>
+    <path d="M367 50V278" stroke="#d6dce6"/>
+    <g><text x="400" y="85" class="label">P = (cos h, sin h)</text>
+    <text x="400" y="128" class="label">B = (1, tan h)</text>
+    <text x="400" y="182" class="blue">Arc AP has length h.</text>
+    <text x="400" y="232" class="label">sin h &lt; h &lt; tan h</text></g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="264" viewBox="0 0 600 264" role="img" aria-labelledby="title desc">
+  <title id="title">Different complements of a line</title>
+  <desc id="desc">The three lines have distinct directions. The blue line W forms a basis of the plane with either red direction when a nonzero vector is chosen on each line.</desc>
+  <rect width="600" height="264" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path class="axis" d="M46 133H554 M300 20V243"/>
+    <path class="guide" d="M80 95L520 171 M116 232L484 34 M318 238L282 28"/>
+    <path class="curve" d="M210 232L390 34"/>
+    <path class="accent" d="M235 29L365 237 M60 213L540 53"/>
+    <path d="M362 65L350 70L358 77Z" class="blue"/>
+    <path d="M300 133L362 65" class="curve" style="stroke-width:3.5"/>
+    <circle cx="300" cy="133" r="4" fill="#242834"/>
+    <g class="label">
+      <text x="397" y="38" class="blue label">W</text>
+      <text x="333" y="71" class="blue label">w</text>
+      <text x="213" y="29" class="red label">U</text>
+      <text x="544" y="52" class="red label">U′</text>
+      <text x="247" y="114">O</text>
+    </g>
+  </g>
+</svg>

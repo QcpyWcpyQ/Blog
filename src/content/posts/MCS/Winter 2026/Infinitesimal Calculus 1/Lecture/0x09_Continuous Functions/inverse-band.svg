@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="337" viewBox="0 0 670 337" role="img" aria-labelledby="title desc">
+  <title id="title">Continuity of an increasing inverse</title>
+  <desc id="desc">Horizontal levels y₁, y₀ and y₂ correspond to x₀ − ε, x₀ and x₀ + ε. The red band of height 2δ is contained in the interval between y₁ and y₂.</desc>
+  <rect width="670" height="337" fill="white"/>
+  <style>
+    text { font: 18px Georgia, 'Times New Roman', serif; fill: #242834 }
+    .label { font-style: italic }
+    .small { font-size: 16px }
+    .axis { stroke: #747e8e; stroke-width: 1.3; fill: none }
+    .guide { stroke: #99a7b7; stroke-width: 1.2; fill: none; stroke-dasharray: 4 4 }
+    .curve { stroke: #325589; stroke-width: 2.6; fill: none }
+    .accent { stroke: #ac4835; stroke-width: 2.2; fill: none }
+    .blue { fill: #325589 }
+    .red { fill: #ac4835 }
+  </style>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <rect x="257" y="31" width="180" height="251" fill="#edf3fb"/>
+    <rect x="101" y="116" width="512" height="60" fill="#fbe8dd"/>
+    <path d="M101 282H624 M101 282V22" class="axis"/>
+    <path d="M101 242H133V282 M101 206H257V282 M101 146H347V282 M101 70H437V282 M101 38H580V282" class="guide"/>
+    <path class="curve" d="M133 242C188 240 209 230 257 206C293 188 319 174 347 146C377 116 403 86 437 70C479 51 528 50 580 38"/>
+    <path d="M101 116H613 M101 176H613" class="accent" style="stroke-width:1.2;stroke-dasharray:5 5"/>
+    <g class="blue">
+      <circle cx="133" cy="242" r="3.5"/><circle cx="257" cy="206" r="4"/><circle cx="437" cy="70" r="4"/><circle cx="580" cy="38" r="3.5"/>
+    </g>
+    <circle cx="347" cy="146" r="4" class="red"/>
+    <g text-anchor="end">
+      <text class="label" x="92" y="247">c</text><text class="label" x="92" y="43">d</text>
+      <text class="label blue" x="92" y="211">y₁</text><text class="label" x="92" y="151">y₀</text><text class="label blue" x="92" y="75">y₂</text>
+      <text class="red label" x="92" y="121">y₀ + δ</text><text class="red label" x="92" y="181">y₀ − δ</text>
+    </g>
+    <g text-anchor="middle">
+      <text class="label" x="133" y="308">a</text><text class="label" x="580" y="308">b</text>
+      <text class="blue label" x="257" y="308">x₀ − ε</text><text class="label" x="347" y="308">x₀</text><text class="blue label" x="437" y="308">x₀ + ε</text>
+      <text class="blue label" x="535" y="32">y = f(x)</text>
+    </g>
+  </g>
+</svg>
