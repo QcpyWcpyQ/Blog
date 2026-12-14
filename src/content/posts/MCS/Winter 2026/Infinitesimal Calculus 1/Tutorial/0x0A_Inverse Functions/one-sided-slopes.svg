@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="230" viewBox="0 0 630 230" role="img" aria-labelledby="title desc">
+  <title id="title">One-sided slopes at the origin</title>
+  <desc id="desc">The graph of the absolute value has a corner. Its difference quotient is minus one on the left, one on the right and undefined at zero.</desc>
+  <style>
+    text{font:16px Georgia,serif;fill:#24364a}path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .axis{stroke:#728496;stroke-width:1.25}.left,.right{stroke-width:3;fill:none}
+    .left{stroke:#aa573c}.right{stroke:#24658b}
+  </style>
+  <rect width="630" height="230" fill="white"/>
+  <g text-anchor="middle"><text x="150" y="23">y = |x|</text><text x="466" y="23">Difference quotient   |h| / h</text></g>
+  <path class="axis" d="M15 180H288l-6 -3m6 3l-6 3M150 201V36l-3 6m3 -6l3 6M330 118H600l-6 -3m6 3l-6 3M466 210V35l-3 6m3 -6l3 6"/>
+  <path class="left" d="M32 62L150 180M341 178H461"/>
+  <path class="right" d="M150 180L268 62M471 58H590"/>
+  <circle cx="150" cy="180" r="3.5" fill="#24364a"/>
+  <g fill="white" stroke-width="2.5"><circle cx="466" cy="178" r="5" stroke="#aa573c"/><circle cx="466" cy="58" r="5" stroke="#24658b"/></g>
+  <text x="290" y="199">x</text><text x="134" y="201">0</text><text x="30" y="136">−1</text><text x="249" y="136">+1</text>
+  <path stroke="#728496" stroke-dasharray="3 4" d="M63 93V147H117M183 147H237V93"/>
+  <text x="446" y="64">1</text><text x="478" y="184">−1</text><text x="451" y="138">0</text><text x="603" y="138">h</text>
+</svg>
