@@ -30,6 +30,11 @@ function startProgressBar(): void {
 	bar.getAnimations().forEach((a) => {
 		a.cancel();
 	});
+	// The curtain already indicates navigation, including long fetches.
+	if (
+		document.documentElement.hasAttribute("data-grid-transition") ||
+		window.matchMedia("(prefers-reduced-motion: reduce)").matches
+	) return;
 	bar.animate(
 		[
 			{ transform: "scaleX(0)", opacity: 1 },
@@ -46,9 +51,9 @@ function startProgressBar(): void {
 function finishProgressBar(): void {
 	const bar = document.getElementById("progress-bar");
 	if (!bar) return;
-	bar.getAnimations().forEach((a) => {
-		a.cancel();
-	});
+	const animations = bar.getAnimations();
+	if (!animations.length) return;
+	for (const animation of animations) animation.cancel();
 	bar.animate(
 		[
 			{ transform: "scaleX(1)", opacity: 1 },
@@ -64,7 +69,11 @@ function finishProgressBar(): void {
  */
 function registerSwupHooks(): void {
 	registerGridPageTransition();
-	window.swup.hooks.on("visit:start", startProgressBar);
+	let finishTimer: number | undefined;
+	window.swup.hooks.on("visit:start", () => {
+		window.clearTimeout(finishTimer);
+		startProgressBar();
+	});
 	// 非首页全屏模式与 overlay 一致（内容在最上面），首页 hero 结构回顶即可，
 	// 均无需自定义 swup 回顶行为，保留默认滚动到顶部
 	// TODO: temp solution to change the height of the banner
@@ -136,7 +145,7 @@ function registerSwupHooks(): void {
 			}
 		}
 	});
-	// 等九宫格完全覆盖后再调整布局，避免旧页面在盖幕过程中跳动。
+	// 等幕布完全覆盖后再调整布局，避免旧页面在盖幕过程中跳动。
 	window.swup.hooks.before("content:replace", (visit: { to: { url: string } }) => {
 		// 先回顶，让后续 FLIP 在 scroll=0 的坐标系内计算：
 		// 若在切页后才回顶，FLIP 的 invert 是按切页前滚动位置校准的，scroll 一复位就会导致
@@ -306,8 +315,7 @@ function registerSwupHooks(): void {
 		// Finish progress bar（WAAPI：快速填满后淡出）
 		finishProgressBar();
 
-		setTimeout(() => {
-			// Just make the transition looks better
+		finishTimer = window.setTimeout(() => {
 			// 移除页面切换保护，恢复过渡动画
 			document.documentElement.classList.remove("is-page-transitioning");
 			scrollFunction();

@@ -1,0 +1,116 @@
+<!-- The same orbit frames the portrait on first load and the emblem on visits. -->
+<div class="transition-scene">
+	<svg class="star-trails" viewBox="0 0 1000 640" fill="none" aria-hidden="true">
+		<g stroke="currentColor" stroke-width=".7">
+			<ellipse cx="500" cy="320" rx="553" ry="182" transform="rotate(-23 500 320)" opacity=".18" />
+			<ellipse cx="500" cy="320" rx="595" ry="195" transform="rotate(-23 500 320)" opacity=".08" />
+			<path class="constellations" d="M55 259 135 195 246 210 310 148 366 165 M686 510 759 441 849 459 914 418" opacity=".28" />
+		</g>
+		<path stroke="currentColor" opacity=".58" stroke-width="1.8" stroke-linecap="round"
+			d="M112 115h0M185 387h0M294 283h0M645 62h0M343 530h0M811 273h0M882 325h0M594 498h0M467 94h0M666 330h0M264 463h0M720 166h0M361 401h0M970 536h0M134 351h0M828 550h0" />
+		<g fill="currentColor">
+			<circle cx="55" cy="259" r="1.5" /><circle cx="135" cy="195" r="2" />
+			<circle cx="310" cy="148" r="1.8" /><circle cx="366" cy="165" r="1.5" />
+			<circle cx="686" cy="510" r="1.5" /><circle cx="849" cy="459" r="2" />
+			<circle cx="914" cy="418" r="1.5" />
+			<path d="M246 202q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8ZM759 432q1 8 7 9-6 1-7 9-1-8-7-9 6-1 7-9Z" />
+			<path opacity=".65" d="M144 498q1 6 5 7-4 1-5 7-1-6-5-7 4-1 5-7ZM856 128q1 6 5 7-4 1-5 7-1-6-5-7 4-1 5-7Z" />
+		</g>
+	</svg>
+	<div class="scene-center">
+		<div class="orbit">
+			<svg class="orbit-ring" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+				<g stroke="currentColor">
+					<circle cx="100" cy="100" r="73" opacity=".32" />
+					<circle cx="100" cy="100" r="84" opacity=".18" stroke-dasharray="1 5" />
+					<path d="M27 100a73 73 0 0 1 73-73m73 73a73 73 0 0 1-73 73" />
+				</g>
+				<g fill="currentColor">
+					<path d="M100 15q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12ZM100 161q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12Z" />
+					<circle cx="27" cy="100" r="2.4" /><circle cx="173" cy="100" r="2.4" />
+				</g>
+			</svg>
+			<slot />
+		</div>
+		<slot name="caption" />
+	</div>
+</div>
+
+<style>
+	.transition-scene {
+		--sky: #f6f5ff;
+		--halo: #d4cafa;
+		--stars: #624397;
+		--ink: #37265e;
+		position: absolute;
+		inset: 0;
+		display: grid;
+		place-items: center;
+		overflow: hidden;
+		background: radial-gradient(ellipse 62vmax 66vmin at 50% 45%, var(--halo), transparent 85%), var(--sky);
+		color: var(--ink);
+	}
+
+	:global(html.dark) .transition-scene {
+		--sky: #090d21;
+		--halo: #332c62;
+		--stars: #d2c4ff;
+		--ink: #faf8ff;
+	}
+
+	.star-trails {
+		position: absolute;
+		width: min(110vw, 170vh);
+		overflow: visible;
+		color: var(--stars);
+		opacity: .76;
+	}
+
+	:global(.startup-intro) .constellations {
+		stroke-dasharray: 360;
+		animation: connect-stars 620ms ease-out 80ms backwards;
+	}
+
+	@keyframes connect-stars {
+		from { stroke-dashoffset: 360; }
+		to { stroke-dashoffset: 0; }
+	}
+
+	.scene-center {
+		display: grid;
+		justify-items: center;
+		position: relative;
+	}
+
+	.orbit {
+		position: relative;
+		display: grid;
+		place-items: center;
+		width: clamp(154px, 26vmin, 216px);
+		aspect-ratio: 1;
+	}
+
+	.orbit-ring {
+		position: absolute;
+		width: 100%;
+		color: var(--stars);
+		animation: orbit-arrive 660ms cubic-bezier(.18, .78, .22, 1) both;
+	}
+
+	@keyframes orbit-arrive {
+		from { opacity: 0; transform: rotate(-24deg) scale(.82); }
+		to { opacity: 1; transform: rotate(48deg); }
+	}
+
+	@media (max-height: 270px) {
+		.orbit { width: 48vh; }
+	}
+
+	@media (max-aspect-ratio: 1/1) {
+		.star-trails {
+			width: min(110vh, 181vw);
+			transform: rotate(-90deg);
+			mask-image: radial-gradient(ellipse 144px 160px, transparent 60%, black);
+		}
+	}
+</style>
