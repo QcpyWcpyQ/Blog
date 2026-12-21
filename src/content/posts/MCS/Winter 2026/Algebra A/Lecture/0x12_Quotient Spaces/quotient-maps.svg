@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="238" viewBox="0 0 640 238" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to complete the quotient diagram</title>
+  <desc id="desc">The dashed arrow is the map to be found. On the left, compose the quotient map π with the given map from V/U to W. On the right, a map T from V to W induces a unique map from V/U to W when T vanishes on U.</desc>
+  <rect width="640" height="238" fill="white"/>
+  <style>
+    text { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; fill: #242834; text-anchor: middle }
+    .space { font-size: 25px; font-style: italic }
+    .label { font-size: 21px; font-style: italic; fill: #325589 }
+    .new { fill: #ac4835 }
+    .given, .induced { fill: none; stroke-width: 2; stroke-linecap: round }
+    .given { stroke: #325589; marker-end: url(#blue) }
+    .induced { stroke: #ac4835; stroke-dasharray: 6 6; marker-end: url(#red) }
+  </style>
+  <defs>
+    <marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7 2 3.5Z" fill="#325589"/></marker>
+    <marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7 2 3.5Z" fill="#ac4835"/></marker>
+  </defs>
+  <path d="M320 23V215" stroke="#d4dae2"/>
+  <g>
+    <text x="68" y="56" class="space">V</text>
+    <text x="253" y="56" class="space">W</text>
+    <text x="68" y="174" class="space">V/U</text>
+    <path class="given" d="M68 69V144"/>
+    <path class="given" d="M97 150L233 64"/>
+    <path class="induced" d="M88 48H231"/>
+    <text x="47" y="113" class="label">π</text>
+    <text x="159" y="35" class="label new">T</text>
+    <text x="184" y="128" class="label">T</text>
+    <path d="M179 111c4-6 8 5 13-1" fill="none" stroke="#325589" stroke-width="1.5"/>
+    <text x="160" y="216">Compose with π</text>
+  </g>
+  <g transform="translate(320 0)">
+    <text x="68" y="56" class="space">V</text>
+    <text x="253" y="56" class="space">W</text>
+    <text x="68" y="174" class="space">V/U</text>
+    <path class="given" d="M68 69V144"/>
+    <path class="induced" d="M97 150L233 64"/>
+    <path class="given" d="M88 48H231"/>
+    <text x="47" y="113" class="label">π</text>
+    <text x="159" y="35" class="label">T</text>
+    <text x="184" y="128" class="label new">T</text>
+    <path d="M179 111c4-6 8 5 13-1" fill="none" stroke="#ac4835" stroke-width="1.5"/>
+    <text x="160" y="216">Factor through π</text>
+  </g>
+</svg>
